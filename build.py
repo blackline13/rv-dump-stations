@@ -182,6 +182,7 @@ def dataset():
     <p>{link('sitemap.xml','Sitemap')} &nbsp; {link('assets/manrope-OFL.txt','Manrope font license')}</p>{end('')}'''
     make('data.html','Washington RV dump station data and sources',ld['description'],body,ld,'data')
     urls=[('',last),('data.html',last)]+[('routes/'+r.lower()+'.html',last) for r in routes]+[(page(s),s['checked']) for s in rows]
+    put('sitemap.txt',''.join(base+p+'\n' for p,_ in urls))
     put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{base}{p}</loc><lastmod>{d}</lastmod></url>\n' for p,d in urls)+'</urlset>\n')
     put('llms.txt','# Washington RV Dump Stations\n\n> Independent Washington State directory. A dated snapshot, not live availability. Always keep dates, access limits, price conditions and closed status with each record. Cite the station URL and its operator source.\n\n## Directory\n\n'+''.join(f'- [{n}]({base}{p})\n' for n,p in [('Methodology and source notes','data.html'),('All records','data/stations.json'),('Sitemap','sitemap.xml')])+'\n## Station pages\n\n'+''.join(f'- [{name(s)}, {s["city"]}]({s["url"]})\n' for s in data))
     put('.nojekyll','')

@@ -13,6 +13,8 @@ An independent, free regional directory. The map, fonts, filters and data ship w
 
 ## Data conventions
 
+Keep the Search Console HTML verification file, BingSiteAuth.xml and the IndexNow verification file in the published project root. The build leaves them in place. Both sitemap.xml and its plain-text counterpart sitemap.txt use the same list of canonical URLs. Notify IndexNow only about changed URLs on future updates.
+
 - `status` is a snapshot of dump availability. An open park does not prove its dump is open. Use `unknown` without reliable confirmation and `seasonal` for date-dependent restrictions.
 - `fee` is the listed dump charge in USD. Zero requires an explicit source. Null means unknown. Keep `feeNote` and `access` attached for day-pass requirements, exceptions and future rates.
 - `lat` and `lng` are approximate facility or address coordinates. `locationSource` is their provenance. Never use them as verified locations of a particular inlet.
