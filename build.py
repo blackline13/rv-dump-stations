@@ -16,13 +16,15 @@ def js(obj):
     return json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
 def read(f):
     return Path(f).read_text(encoding='utf-8')
-kinds={'local':'Local facility','rest':'Rest area','park':'State park','travel':'Travel stop','federal':'Federal campground','private':'Private facility'}
+kinds={'local':'Local facility','rest':'Rest area','park':'State park','travel':'Travel stop','federal':'Federal facility','private':'Private facility'}
 statuses={'open':'Reported open','unknown':'Check status','seasonal':'Seasonal','closed':'Closed'}
-visits={'public':'Day visitors welcome','guests':'Overnight guests only','customers':'Customers only','members':'Members only','unknown':'Confirm day access'}
-regions={'':'Pacific Northwest','WA':'Washington','OR':'Oregon'}
+visits={'public':'Day visitors welcome','guests':'Overnight guests only','customers':'Customers only','members':'Members only','residents':'Residents only','unknown':'Confirm day access'}
+regions={'':'West Coast','WA':'Washington','OR':'Oregon','CA':'California'}
 pages={state:area.lower()+'.html' if state else 'index.html' for state,area in regions.items()}
-by_state={state:[s for s in rows if s['state']==state] for state in ('WA','OR')}
+by_state={state:[s for s in rows if s['state']==state] for state in regions if state}
 routes={'WA':['I-5','I-90','I-82'],'OR':['I-5','US 101','I-84','US 97','US 20']}
+ca_roads=['I-5','US 101','CA 1','US 395','CA 99','I-80','I-10','I-15','I-8','I-40','US 50','CA 89','CA 178','CA 49','CA 70','CA 58','CA 120','CA 190','CA 108']
+routes['CA']=[r for r in ca_roads if sum(r in (s['road'] or '').split('/') for s in by_state['CA'])>=3]
 or_fees='https://stateparks.oregon.gov/index.cfm?do=visit.faq'
 or_roads='https://tripcheck.com/pages/rest-areas-rv-dump-stations'
 rate='https://parks.wa.gov/passes-permits/fees'
@@ -35,12 +37,13 @@ def page(s):return 'stations/'+s['id']+'.html'
 def name(s):return s['name']+(' ('+s['direction'].lower()+')' if s['direction'] else '')
 def price(s):
     if s['fee'] is None:return 'Check fee' if s['feeNote'] and '$' in s['feeNote'] else 'Fee unlisted'
-    if s['fee']==0:return 'Free dump' if s['state']=='OR' else 'Free'
+    if s['fee']==0 and s['access']=='residents':return 'Free for residents only'
+    if s['fee']==0:return 'Free dump' if s['state']!='WA' else 'Free'
     usd=str(s['fee']) if isinstance(s['fee'],int) else format(s['fee'],'.2f')
     return '$'+usd+(' + pass' if s['state']=='WA' and s['kind']=='park' else '')
 def maps(s):
     if s['accuracy']=='area':
-        q=name(s)+', '+s['road']+', Oregon'
+        q=name(s)+', '+(s['road'] or s['city'])+', '+regions[s['state']]
     elif s['kind']=='federal' or s['accuracy']=='station':
         q=f"{s['lat']},{s['lng']}"
     else:q=f"{s['lat']},{s['lng']}" if s['kind']=='rest' else s['address']
@@ -52,7 +55,7 @@ def make(file,title,description,body,ld,kind='article',scripts='',region=''):
     records=regions[region].lower() if region else 'stations'
     can=base+('' if file=='index.html' else file)
     ld={'@context':'https://schema.org',**ld}
-    scripts+=f'<script defer src="{root}assets/app.js?v=3"></script>'
+    scripts+=f'<script defer src="{root}assets/app.js?v=4"></script>'
     put(file,f'''<!doctype html>
 <html lang="en-US"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -62,7 +65,7 @@ def make(file,title,description,body,ld,kind='article',scripts='',region=''):
 <link rel="alternate" type="application/json" href="{root}data/{records}.json" title="{regions[region]} RV station records">
 <link rel="sitemap" type="application/xml" href="{root}sitemap.xml">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{can}">
-<link href="{root}assets/style.css?v=3" rel="stylesheet">
+<link href="{root}assets/style.css?v=4" rel="stylesheet">
 <script type="application/ld+json">{js(ld)}</script>{scripts}</head>
 <body class="{kind}" data-region="{region}"><a href="#main" class="skip">Skip to content</a>{header(root,kind)}
 {body}
@@ -87,7 +90,7 @@ def options(data):
 def listing(collection):
     return {'@type':'ItemList','numberOfItems':len(collection),'itemListElement':[{'@type':'ListItem','position':i,'name':name(s),'url':base+page(s)} for i,s in enumerate(collection,1)]}
 def route_path(state,r):
-    prefix='oregon-' if state=='OR' else ''
+    prefix=regions[state].lower()+'-' if state!='WA' else ''
     return 'routes/'+prefix+r.lower().replace(' ','-')+'.html'
 def route_links(root,state=''):
     return ' '.join(link(root+route_path(code,r),code+' '+r+' guide') for code in routes if not state or state==code for r in routes[code])
@@ -105,7 +108,7 @@ def home(state):
     tabs=''
     for code,area in regions.items():
         selected=' aria-current="page"' if state==code else ''
-        tabs+=f'<a href="{pages[code]}"{selected}>{area if code else "Both states"}</a>'
+        tabs+=f'<a href="{pages[code]}"{selected}>{area if code else "All"}</a>'
     keys={'park':'State park','rest':'Rest area','local':'Local','travel':'Travel stop','federal':'Federal','private':'Private'}
     legend=''.join(f'<span class="{k}">{icon(k)}{label}</span>' for k,label in keys.items() if k in types)
     latest=max(s['checked'] for s in collection)
@@ -118,12 +121,12 @@ def home(state):
         fields=('id','name','state','lat','lng','accuracy','city','kind','status','fee','access','checked','road','direction','address','hours','feeNote')
         public=[{k:s[k] for k in fields}|{'maps':maps(s),'price':price(s),'visit':visits[s['access']]} for s in collection]
         put('assets/points.js','window.stations='+js(public)+'.filter(s=>!document.body.dataset.region||s.state===document.body.dataset.region);\nwindow.icons='+js({k:icon(k) for k in paths})+';\n')
-    area=title if state else 'Washington and Oregon'
+    area=title if state else 'Washington, Oregon and California'
     heading=area+' RV Dump Stations'
     url=base+(pages[state] if state else '')
     desc=f'Explore {len(collection)} RV dump stations in {area}. Compare fees, day access, closures and highway locations with links to operator sources.'
     ld={'@type':'CollectionPage','name':heading,'dateModified':latest,'url':url,'mainEntity':listing(collection)}
-    scripts=''.join(f'<script defer src="assets/{n}.js?v=3"></script>' for n in ('roads','points','atlas'))
+    scripts=''.join(f'<script defer src="assets/{n}.js?v=4"></script>' for n in ('roads','points','atlas'))
     make(pages[state],heading+' | Map, fees and access',desc,viewport,ld,'home',scripts,state)
 def distance(a,b):
     d=math.radians
@@ -147,7 +150,7 @@ def detail(s):
     sources={s['source']:s['sourceName']}
     if s['extraSource']:
         u=s['extraSource']
-        sources.setdefault(u,'Oregon state park fees and access' if u==or_fees else 'Winter schedule' if u==winter else 'Fee reference' if 'rvmap' in u else 'Rest area rules' if 'leg.wa' in u else 'Additional operator information')
+        sources.setdefault(u,'Oregon state park fees and access' if u==or_fees else 'Winter schedule' if u==winter else 'Fee reference' if 'rvmap' in u else 'Rest area rules' if 'leg.wa' in u else 'Pilot nearby locations and services' if 'pilotcompany.com' in u else 'Additional reference' if state=='CA' else 'Additional operator information')
     if s['state']=='WA' and s['kind']=='park':
         sources.update({rate:'Park fees',passlist:'Pass rules and park list'})
     if state=='OR' and s['kind']=='park':
@@ -177,8 +180,8 @@ def detail(s):
     facts=''.join(f'<div><dt>{key}</dt><dd>{esc(val)}</dd></div>' for key,val in facts)
     route=''.join(f'<a class="action" href="../{route_path(state,r)}">View {r} guide</a>' for r in routes[state] if r in (s['road'] or '').split('/'))
     area='Only the town is mapped.' if s['accuracy']=='town' else 'Map pins mark approximate facility locations.'
-    if s['accuracy']=='area':area='The marker is an approximate landmark. Use the eastbound rest area entrance only.'
-    if s['accuracy']=='station':area='The pin uses Oregon State Parks dump station coordinates.'
+    if s['accuracy']=='area':area='The marker is an approximate landmark.'+(' Use the eastbound rest area entrance only.' if state=='OR' else '')
+    if s['accuracy']=='station':area='The pin uses agency dump station coordinates.'
     body=f'''{start(state=state)}<div class="title-row"><h1>{esc(name(s))}</h1>{bookmark(s)}</div>
     <p class="location">{icon("pin")}{esc(location)}</p>
     <p class="notice {st}">{badge(s)}<span>Checked {when(s['checked'])}</span></p>
@@ -192,18 +195,18 @@ def detail(s):
 def guide(state,r):
     selected=[s for s in by_state[state] if r in (s['road'] or '').split('/')]
     body=start(state=state)
-    if r=='I-5':
-        other_state='WA' if state=='OR' else 'OR'
-        body+=f'<p>{link("../"+route_path(other_state,r),"Continue on I-5 in "+regions[other_state])}</p>'
-    if state=='OR':
-        east=r in ('I-84','US 20')
+    for adjacent in {'WA':['OR'],'OR':['WA','CA'],'CA':['OR']}[state]:
+        if r in routes[adjacent]:
+            body+=f'<p>{link("../"+route_path(adjacent,r),"Continue on "+r+" in "+regions[adjacent])}</p>'
+    if state!='WA':
+        east=r in ('I-84','US 20','I-80','I-10','I-8','I-40','US 50','CA 178','CA 58','CA 120','CA 190','CA 108')
         order='west to east' if east else 'north to south'
         selected.sort(key=lambda s:s['lng'] if east else -s['lat'])
-        title=f'{r} RV dump stations in Oregon'
-        desc=f'Find {len(selected)} Oregon RV dump stops near {r}, listed from {order}. Compare access, published fees and seasonal restrictions.'
+        title=f'{r} RV dump stations in {regions[state]}'
+        desc=f'Find {len(selected)} {regions[state]} RV dump stops near {r}, listed from {order}. Compare access, published fees and seasonal restrictions.'
         body+=f'<h1>{title}</h1><p>{desc} Some stops require a detour. Check the operator’s directions before turning off the highway.</p>'
         for s in selected:
-            body+=f'<section class="stop"><h2>{link("../"+page(s),name(s))}</h2><p>{esc(s["city"])}, OR · {visits[s["access"]]}</p>'
+            body+=f'<section class="stop"><h2>{link("../"+page(s),name(s))}</h2><p>{esc(s["city"])}, {state} · {visits[s["access"]]}</p>'
             body+=f'<div class="meta">{badge(s)}<span>{esc(price(s))}</span><span>{when(s["checked"])}</span></div><p>{esc(s["note"])}</p></section>'
         make(route_path(state,r),title,desc,body+end(),listing(selected))
         return
@@ -237,15 +240,15 @@ def export(stem,records):
 def dataset():
     data=export('stations',rows)
     downloads={'csv':'text/csv','json':'application/json','geojson':'application/geo+json'}
-    ld={'@type':'Dataset','name':'Washington and Oregon RV dump stations',
-        'description':'Operator-sourced RV dump station locations, status snapshots, access and fee conditions in Washington and Oregon.',
-        'url':base+'data.html','dateModified':last,'spatialCoverage':['Washington State, USA','Oregon, USA'],'distribution':[]}
+    ld={'@type':'Dataset','name':'Washington, Oregon and California RV dump stations',
+        'description':'Operator-sourced RV dump station locations, status snapshots, access and fee conditions in Washington, Oregon and California.',
+        'url':base+'data.html','dateModified':last,'spatialCoverage':['Washington State, USA','Oregon, USA','California, USA'],'distribution':[]}
     buttons=''
     for state,area in regions.items():
         stem=area.lower() if state else 'stations'
         records=by_state[state] if state else rows
         if state:export(stem,records)
-        buttons+=f'<h2>{link(pages[state],area if state else "Both states")} ({len(records)})</h2><div class="actions">'
+        buttons+=f'<h2>{link(pages[state],area if state else "All states")} ({len(records)})</h2><div class="actions">'
         for k,v in downloads.items():
             target=f'data/{stem}.{k}'
             label=k.upper() if k!='geojson' else 'GeoJSON'
@@ -253,7 +256,7 @@ def dataset():
             buttons+=f'<a class="action" aria-label="Download {area} {label}" href="{target}" download>{icon("download")}{label}</a>'
         buttons+='</div>'
     counts={k:sum(s['status']==k for s in data) for k in statuses}
-    body=f'''{start('')}<h1>Data &amp; sources</h1><p>Our free, independent directory covers {len(data)} listings in Washington and Oregon. Each direction or separate entrance may have its own record. Several dump lanes at one facility can share a listing.</p>
+    body=f'''{start('')}<h1>Data &amp; sources</h1><p>Our free, independent directory covers {len(data)} listings in Washington, Oregon and California. Each direction or separate entrance may have its own record. Several dump lanes at one facility can share a listing.</p>
     <p>Last review on {when(last)}. This is a selection of sites, including closures. Conditions can change between checks.</p>
     {buttons}
     <h2>How to read the status</h2><p>We check operator pages, seasonal schedules and posted notices. The date on each page records our source review. We have not inspected the sites in person.</p>
@@ -264,20 +267,23 @@ def dataset():
     <div class="sources">{link(rate,'State park fees',True)}{link(passlist,'Pass coverage',True)}{link(winter,'Seasonal schedule',True)}{link(roads,'WSDOT rest areas',True)}</div>
     <p>Oregon State Parks charges $10 at participating dump stations. Other state parks currently have no dump fee. Day-use parking may cost extra. Read the park’s instructions before arrival.</p>
     <div class="sources">{link(or_fees,'Oregon State Parks FAQ',True)}{link(or_roads,'ODOT dump stations',True)}</div>
+    <p>California charges vary by facility. A day-use fee may be separate from the dump fee. Some sites limit access to local residents or registered campers. A rest area can remain open after its RV dump closes.</p>
+    <div class="sources">{link('https://parks.ca.gov/Find-a-Park','California State Parks',True)}{link('https://dot.ca.gov/programs/design/lap-landscape-architecture-and-community-livability/lap-liv-h-safety-roadside-rest-areas','Caltrans rest areas',True)}</div>
+    <p>California rest area records and coordinates adapted from {link('https://data.ca.gov/@caltrans/safety-roadside-rest-areas','Caltrans Safety Roadside Rest Areas',True)}. We check closures separately from the inventory.</p>
     <h2>Using the map</h2><p>Markers show parks, facilities or approximate addresses. Records marked “station” use agency dump coordinates. A pin marked “area” uses a nearby landmark. Check the direction of travel before taking an exit. Check the facility address and road signs to find the inlet. Distance sorting uses straight lines. The regional map does not provide turn-by-turn navigation.</p>
     <p>Saved stations stay in your browser. Near me uses your location only after permission and computes distances on your device. We do not send your coordinates to a map service. External links open third-party sites.</p>
     <h2>Using these records</h2><p>Each record includes a stable page URL, the source, the check date, the fee and any access notes. When quoting a price, include feeNote and access. Cite the station page with its check date and reconfirm the operator’s notice for travel today.</p>
     <p>To suggest a correction, include a station name and operator link in a {link('https://github.com/blackline13/rv-dump-stations/issues/new','public issue',True)}. Avoid sharing personal information.</p>
     <h2>Map credits</h2><p>Roads, water and boundaries from {link('https://www.naturalearthdata.com/','Natural Earth',True)}. Terrain from {link('https://registry.opendata.aws/terrain-tiles/','Mapzen Terrain Tiles',True)}. United States 3DEP and global GMTED2010 and SRTM data courtesy of the U.S. Geological Survey. Global ETOPO1 terrain data from NOAA. Canada terrain data contains information licensed under the Open Government Licence for Canada. {link('https://github.com/tilezen/joerd/blob/master/docs/attribution.md','Full terrain credits',True)}.</p>
     <p>{link('sitemap.xml','Sitemap')} &nbsp; {link('assets/manrope-OFL.txt','Manrope font license')}</p>{end('')}'''
-    make('data.html','Washington and Oregon RV dump station data and sources',ld['description'],body,ld,'data')
+    make('data.html','Washington, Oregon and California RV dump station data and sources',ld['description'],body,ld,'data')
     urls=[('',last),('data.html',last)]
     urls+=[(pages[k],last) for k in by_state]
     urls+=[(route_path(state,r),last) for state in routes for r in routes[state]]
     urls+=[(page(s),s['checked']) for s in rows]
     put('sitemap.txt',''.join(base+p+'\n' for p,_ in urls))
     put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{base}{p}</loc><lastmod>{d}</lastmod></url>\n' for p,d in urls)+'</urlset>\n')
-    put('llms.txt','# Washington and Oregon RV Dump Stations\n\n> Independent directory for Washington and Oregon. A dated snapshot, not live availability. Always keep dates, access limits, price conditions and closed status with each record. Cite the station URL and its operator source.\n\n## Directory\n\n'+''.join(f'- [{n}]({base}{p})\n' for n,p in [('Oregon map and station pages','oregon.html'),('Washington map and station pages','washington.html'),('Oregon records','data/oregon.json'),('Washington records','data/washington.json'),('Methodology and source notes','data.html'),('All records','data/stations.json'),('Sitemap','sitemap.xml')])+'\n## Station pages\n\n'+''.join(f'- [{name(s)}, {s["city"]}, {s["state"]}]({s["url"]})\n' for s in data))
+    put('llms.txt','# Washington, Oregon and California RV Dump Stations\n\n> Independent directory for Washington, Oregon and California. A dated snapshot, not live availability. Always keep dates, access limits, price conditions and closed status with each record. Cite the station URL and its operator source.\n\n## Directory\n\n'+''.join(f'- [{n}]({base}{p})\n' for n,p in [('California map and station pages','california.html'),('California records','data/california.json'),('Oregon map and station pages','oregon.html'),('Washington map and station pages','washington.html'),('Oregon records','data/oregon.json'),('Washington records','data/washington.json'),('Methodology and source notes','data.html'),('All records','data/stations.json'),('Sitemap','sitemap.xml')])+'\n## Station pages\n\n'+''.join(f'- [{name(s)}, {s["city"]}, {s["state"]}]({s["url"]})\n' for s in data))
     put('.nojekyll','')
     put('assets/rv.svg',brand().replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" color="#166047" '))
 if __name__=='__main__':

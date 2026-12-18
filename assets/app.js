@@ -41,16 +41,18 @@ function notice(t){$('notice').textContent=t;$('notice').hidden=!t}
 // Compare complete route numbers and directions, never digits in a street or ZIP code.
 function searchTerms(value){
  const roads=[];
- const rest=value.replace(/\b(interstate|i|u\.?s\.?|s\.?r\.?|wa|or|washington|oregon)\s*[- ]?\s*(\d{1,3}[a-z]?)\b/gi,(_,prefix,number)=>{
+ const rest=value.replace(/\b(interstate|i|u\.?s\.?|s\.?r\.?|wa|or|ca|washington|oregon|california)\s*[- ]?\s*(\d{1,3}[a-z]?)\b/gi,(_,prefix,number)=>{
   const part=norm(prefix);
-  const kind={interstate:'i',wa:'sr',washington:'sr',oregon:'or'}[part]||part;
-  roads.push(kind+number.toLowerCase());
+  const kind={interstate:'i',wa:'sr',washington:'sr',oregon:'or',california:'ca'}[part]||part;
+  const route=kind+number.toLowerCase();
+  const ca=part==='sr'&&(document.body.dataset.region==='CA'||/\b(ca|california)\b/i.test(value)||!stations.some(s=>s.highways?.includes(route)));
+  roads.push(ca?'ca'+number.toLowerCase():route);
   return ' '
  });
  const words=rest.split(/[\s,]+/).map(norm).filter(Boolean);
- const state={wa:'WA',washington:'WA',or:'OR',oregon:'OR'};
+ const state={wa:'WA',washington:'WA',or:'OR',oregon:'OR',ca:'CA',california:'CA'};
  const ways={nb:'Northbound',sb:'Southbound',wb:'Westbound',eb:'Eastbound'};
- const city=norm(rest)==='oregoncity'?'Oregon City':null;
+ const city=/^oregoncity(or)?$/.test(norm(rest))?'Oregon City':/^californiacity(ca)?$/.test(norm(rest))?'California City':null;
  return s=> (!city||s.city===city)&&roads.every(r=>s.highways.includes(r))&&words.every(w=>{
   if(Object.hasOwn(state,w))return s.state===state[w];
   if(Object.hasOwn(ways,w))return s.direction===ways[w];
