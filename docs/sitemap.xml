@@ -2,9 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://blackline13.github.io/rv-dump-stations/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://blackline13.github.io/rv-dump-stations/data.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/washington.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/oregon.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://blackline13.github.io/rv-dump-stations/routes/i-5.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://blackline13.github.io/rv-dump-stations/routes/i-90.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://blackline13.github.io/rv-dump-stations/routes/i-82.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/routes/oregon-i-5.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/routes/oregon-us-101.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/routes/oregon-i-84.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/routes/oregon-us-97.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/routes/oregon-us-20.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://blackline13.github.io/rv-dump-stations/stations/lott-rv-dump-station.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://blackline13.github.io/rv-dump-stations/stations/elma-rest-area-eastbound.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://blackline13.github.io/rv-dump-stations/stations/camano-island-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
@@ -108,4 +115,85 @@
   <url><loc>https://blackline13.github.io/rv-dump-stations/stations/schrag-rest-area-westbound.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://blackline13.github.io/rv-dump-stations/stations/scatter-creek-rest-area-northbound.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://blackline13.github.io/rv-dump-stations/stations/sprague-lake-rest-area-eastbound.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-bullards-beach-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-eugene-regional-wastewater-treatment-plant.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-clackamette-rv-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-nehalem-bay-wastewater-treatment-plant.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-crook-county-rv-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-salmon-harbor-marina.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-sweet-home-rv-dump.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-pilot-rv-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-sisters-gateway-park-and-mobility-hub.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-bayport-rv-park-at-scappoose-bay.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-carl-g-washburne-memorial-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-champoeg-state-heritage-area.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-humbug-mountain-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-wallowa-lake-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-william-m-tugman-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-port-of-siuslaw-campground.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-beverly-beach-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-big-eddy-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-bull-prairie-campground.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-clyde-holliday-state-recreation-site.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-douglas-county-fairgrounds.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-farewell-bend-state-recreation-area.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-fort-stevens-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-harris-beach-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-hudson-parcher-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-jessie-m-honeyman-memorial-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-lapine-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-nehalem-bay-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-scappoose-rv-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-silver-falls-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-south-beach-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-the-cove-palisades-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-valley-of-the-rogue-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-bay-city-rv-dump-station.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-camping-world-eugene-coburg.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-camping-world-portland-wood-village.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-charles-reynolds-rest-area.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-loves-travel-stop-312.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-loves-travel-stop-569.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-loves-travel-stop-728.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-loves-travel-stop-795.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-loves-travel-stop-823.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-port-of-newport-south-beach-marina.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-sinclair-gas-station-in-hines.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-sinclair-gas-station-in-union.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-ta-coburg-0482.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-union-creek-campground-at-phillips-reservoir.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-gull-point-campground.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-linn-county-expo-center.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-river-bend-county-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-waterloo-county-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-bishs-rv-junction-city.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-digit-point-campground.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-harbor-vista-county-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-polk-county-fairgrounds.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-tenmile-lakes-county-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-lake-owyhee-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-unity-lake-state-recreation-site.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-marine-park-campground.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-ainsworth-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-goose-lake-state-recreation-area.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-memaloose-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-milo-mciver-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-prineville-reservoir-state-park-jasper-point.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-barton-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-feyrer-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-metzler-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-sisters-creekside-campground.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-gerber-recreation-area.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-hyatt-lake-campground.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-lepage-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-pine-meadows-campground.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-schwarz-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-topsy-campground.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-walt-haring-sno-park-and-campground.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-cape-lookout-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-collier-memorial-state-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-mazama-campground-at-crater-lake-national-park.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-lincoln-city-inlet-avenue-lot.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-quosatana-campground.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://blackline13.github.io/rv-dump-stations/stations/or-richardson-park.html</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

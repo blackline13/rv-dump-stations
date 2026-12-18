@@ -23,6 +23,7 @@ updateBookmarks();
 if(!document.body.classList.contains('home')){
  all('[data-save]').forEach(b=>b.onclick=()=>save(b.dataset.save));return
 }
+const initialHeading=$('heading').textContent;
 const query=$('query'),form=$('form'),sort=$('sort'),popup=$('callout'),list=$('list');
 const rows=new Map(all('[data-id]').map(li=>[li.dataset.id,li])),p=new URLSearchParams(location.search);
 const small=()=>matchMedia('(max-width:760px)').matches;
@@ -33,7 +34,10 @@ function fmt(s){return s.name+(s.direction?' ('+s.direction.toLowerCase()+')':''
 function place(s){return fmt(s)+', '+s.city}
 function notice(t){$('notice').textContent=t;$('notice').hidden=!t}
 function match(s,f=filters){
- const has=needle=>s.haystack.includes(norm(needle));
+ const phrase=query.value.trim();
+ if(/^oregon city$/i.test(phrase)&&s.city!=='Oregon City')return false;
+ if(/^OR[ -]?[0-9]+$/i.test(phrase)&&!s.road?.split('/').some(r=>norm(r)===norm(phrase)))return false;
+ const has=needle=>/^OR[ -]?[0-9]+$/i.test(phrase)||(/^(WA|OR|Washington|Oregon)$/i.test(needle)?[s.state,s.state==='WA'?'Washington':'Oregon'].some(t=>norm(t)===norm(needle)):s.haystack.includes(norm(needle)));
  return (!area||area.includes(s.id))&&(!onlySaved||saved.has(s.id))
   &&query.value.trim().split(/\s+/).every(has)
   &&(!f.access||s.access===f.access)&&(!f.status||s.status===f.status)
@@ -53,6 +57,7 @@ function syncURL(){
  try{history.replaceState(null,'',location.pathname+(params.size?'?'+params:''))}catch{}
 }
 function mode(show){
+ $('mapkey').setAttribute('aria-expanded','false');
  document.body.classList.toggle('mapping',show&&small());
  $('mode').innerHTML=show&&small()?icons.list+'List ('+list.querySelectorAll('li:not([hidden])').length+')':icons.map+'Map';
  if(show)atlas.geometry();
@@ -83,7 +88,7 @@ function pick(item){
   current=item;
   const row=rows.get(item.id);row.classList.add('selected');atlas.select(item);
   if(!small())row.scrollIntoView({block:'nearest'});
-  popup.insertAdjacentHTML('beforeend','<h2>'+text(fmt(item))+'</h2><p>'+text(item.address)+'</p><div class="meta">'+row.querySelector('.state').outerHTML+'<span class="price">'+text(item.price)+'</span></div><p>'+text(item.hours||'Confirm hours with the operator.')+'</p><div class="actions"><a class="primary action" href="stations/'+item.id+'.html">Station details</a><a class="action" target="_blank" rel="noopener noreferrer" href="'+text(item.maps)+'">'+icons.go+'Google Maps</a></div>')
+  popup.insertAdjacentHTML('beforeend','<h2>'+text(fmt(item))+'</h2><p>'+text(item.address)+'</p><div class="meta">'+row.querySelector('.state').outerHTML+'<span class="price">'+text(item.price)+'</span></div><p>'+text(item.visit)+' · '+text(item.hours||'Confirm hours with the operator.')+'</p>'+(item.feeNote?'<p>'+text(item.feeNote)+'</p>':'')+'<div class="actions"><a class="primary action" href="stations/'+item.id+'.html">Station details</a><a class="action" target="_blank" rel="noopener noreferrer" href="'+text(item.maps)+'">'+icons.go+'Google Maps</a></div>')
  }
  syncURL()
 }
@@ -102,7 +107,9 @@ function render(fit=true){
  }
  list.replaceChildren(frag);list.parentElement.scrollTop=0;
  $('saved').classList.toggle('active',onlySaved);$('explore').classList.toggle('active',!onlySaved);
- $('heading').textContent=onlySaved?'Saved stations':'Washington';
+ $('heading').textContent=onlySaved?'Saved stations':initialHeading;
+ $('regions').hidden=onlySaved;
+ $('fee-info').hidden=filters.fee!=='free';
  $('free').setAttribute('aria-pressed',String(filters.fee==='free'));$('open').setAttribute('aria-pressed',String(filters.status==='open'));
  const n=Object.values(filters).filter(Boolean).length;
  $('filters').classList.toggle('on',!!n);$('filters').querySelector('b').hidden=!n;$('filters').querySelector('b').textContent=n;
@@ -140,12 +147,12 @@ function gps(){
 }
 for(let s of stations){
  const li=rows.get(s.id);
- s.haystack=norm([s.name,s.city,s.address,s.road,s.direction,s.direction?s.direction.slice(0,1)+'B':'',s.kind].join(' '));
+ s.haystack=norm([s.name,s.city,s.state,s.state==='WA'?'Washington':'Oregon',s.address,s.road,s.direction,s.direction?s.direction.slice(0,1)+'B':'',s.kind].join(' '));
  li.querySelector('[data-save]').onclick=()=>{save(s.id);if(onlySaved)render()};
  li.querySelector('[data-pin]').onclick=()=>pick(s);
  li.onmouseenter=()=>atlas.highlight(s.id);li.onmouseleave=()=>atlas.highlight(null)
 }
-for(const key of ['saved','explore'])$(key).onclick=e=>{if(!e.metaKey&&!e.ctrlKey){e.preventDefault();reset(key==='saved')}};
+for(const key of ['saved','explore'])$(key).onclick=e=>{if(!document.body.dataset.region&&!e.metaKey&&!e.ctrlKey){e.preventDefault();reset(key==='saved')}};
 $('free').onclick=()=>{filters.fee=filters.fee==='free'?'':'free';render()};
 $('open').onclick=()=>{filters.status=filters.status==='open'?'':'open';render()};
 $('clear').onclick=()=>reset(onlySaved);
@@ -153,6 +160,7 @@ $('empty').querySelector('button').onclick=()=>reset(false);
 $('near').onclick=gps;
 query.oninput=()=>{area=null;render()};
 sort.onchange=()=>{if(sort.value==='near'&&!point)gps();else render(false)};
+$('mapkey').onclick=()=>{const k=$('mapkey');k.setAttribute('aria-expanded',k.getAttribute('aria-expanded')!=='true')};
 $('mode').onclick=()=>{mode(!document.body.classList.contains('mapping'));syncURL()};
 function preview(){
  const next=Object.fromEntries(new FormData(form)),n=stations.filter(s=>match(s,next)).length;
@@ -165,7 +173,7 @@ $('filters').onclick=()=>{
 $('dismiss').onclick=()=>$('dialog').close();
 form.onchange=preview;form.onreset=()=>requestAnimationFrame(preview);
 form.onsubmit=e=>{e.preventDefault();filters=Object.fromEntries(new FormData(form));$('dialog').close();render()};
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('dialog').open){pick(null);$('layeroptions').hidden=true;$('layer').setAttribute('aria-pressed','false')}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('dialog').open){pick(null);$('mapkey').setAttribute('aria-expanded','false');$('layeroptions').hidden=true;$('layer').setAttribute('aria-pressed','false')}});
 for(const sel of form.querySelectorAll('select')){
   sel.value=p.get(sel.name)||'';filters[sel.name]=sel.value
 }

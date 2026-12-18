@@ -292,3 +292,58 @@ dd{margin:var(--space-2xs) 0;font-weight:700;overflow-wrap:anywhere}
  .workspace{display:block;height:auto;max-width:860px}
  #side,.results{height:auto;overflow:visible}
 }
+
+.travel{--key:#764887}
+.federal{--key:#326968}
+.controls{padding-top:20px}
+.controls h1{font-size:clamp(23px,2vw,30px)}
+.controls .title-row{flex-wrap:nowrap}
+.checkdate time{white-space:nowrap}
+.controls .search{margin-top:14px}
+#regions{display:flex;gap:4px;background:#e9eee6;border-radius:12px;padding:4px;margin-top:14px}
+#regions[hidden]{display:none}
+#regions a{flex:1;text-decoration:none;text-align:center;font-size:14px;font-weight:700;color:var(--quiet);padding:7px 5px;border-radius:9px}
+#regions a[aria-current]{background:var(--base);color:var(--forest);box-shadow:0 1px 4px #1a32232b}
+#regions a:hover{color:var(--green);text-decoration:underline}
+.legend{width:max-content;max-width:calc(100% - 32px);flex-wrap:wrap;justify-content:center;gap:8px 14px}
+.legend span{white-space:nowrap}
+#side footer a{margin-right:13px}
+@media(max-width:1150px),(max-height:700px){
+ .controls{padding-top:12px}
+ .checkdate{white-space:normal;text-align:right;max-width:94px}
+ #regions,.controls .search{margin-top:10px}
+}
+@media(max-width:760px){
+ .controls h1{font-size:24px}
+ #regions a{font-size:13px}
+ .mapping #regions{margin-top:6px}
+ .mapping .legend{gap:5px 12px;max-width:calc(100% - 20px)}
+ .mapping .controls .search{margin-top:8px}
+}
+@media(max-width:360px){
+ .controls h1{font-size:21px}
+ .controls .checkdate{font-size:11px}
+}
+@media(max-height:580px){#regions{margin-top:4px}#regions a{padding-block:4px}.controls .search{margin-top:6px}}
+
+.private{--key:#8c4651}
+#fee-info{color:var(--quiet);font-size:13px;line-height:1.4;margin-top:10px}
+#mapkey{display:none}
+@media(max-width:1320px){
+ #mapkey{display:flex;position:absolute;bottom:22px;left:18px;box-shadow:var(--fly);border-radius:10px;background:var(--base);padding-inline:12px;z-index:6}
+ #mapkey .ico{width:17px;height:17px}
+ #mapkey[aria-expanded=false]+.legend{display:none}
+ #mapkey[aria-expanded=true]+.legend{display:flex;bottom:75px;max-width:min(390px,calc(100% - 36px));padding:12px}
+ #atlas:has(#callout:not([hidden])) #mapkey,#atlas:has(#callout:not([hidden])) .legend{display:none}
+}
+@media(max-width:760px){
+ .mapping .controls>.title-row{display:none}
+ .mapping #regions{margin-top:0}
+ #mapkey{bottom:18px;left:12px;padding-inline:9px;gap:6px}
+ .mapping #fee-info{display:none}
+ .mapping .controls{padding-top:10px}
+}
+@media(max-width:360px){
+ .search input{font-size:14px}
+ #mapkey{font-size:13px}
+}

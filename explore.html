@@ -1,13 +1,15 @@
 <main id="main" class="workspace">
 <section id="side" aria-labelledby="heading">
 <div class="controls">
-  <div class="title-row"><h1 id="heading">Washington</h1><span class="checkdate" title="Source review date">Checked {date}</span></div>
+  <div class="title-row"><h1 id="heading">{region}</h1><span class="checkdate" title="Source review date">Checked <time>{date}</time></span></div>
+  <div id="regions" role="navigation" aria-label="Browse by state">{regions}</div>
   <label class="search" for="query">{i-search}<input id="query" type="search" name="q" aria-label="Search by city, station or highway" placeholder="Search city, station or highway" autocomplete="off" spellcheck="false"></label>
   <div class="pills">
-    <button type="button" id="free" aria-pressed="false">{i-tag}Free only</button>
+    <button type="button" id="free" aria-pressed="false">{i-tag}Free dump</button>
     <button type="button" id="open" aria-pressed="false">{i-open}Reported open</button>
     <button type="button" id="filters">{i-filters}Filters<b hidden></b></button>
   </div>
+  <p id="fee-info" hidden>Free dump only. Parking or entry fees may apply. Check access and closures.</p>
   <div id="notice" role="status" hidden></div>
 </div>
 <div class="results">
@@ -21,7 +23,7 @@
   <footer><div>{routes}</div><a href="data.html">Sources and downloads</a><a href="sitemap.xml">Sitemap</a></footer>
 </div>
 </section>
-<section id="atlas" aria-label="Washington station map">
+<section id="atlas" aria-label="{region} station map">
   <div id="plane" tabindex="0" role="region" aria-label="Regional map. Use arrow keys to pan, plus and minus to zoom.">
   <canvas id="terrain" aria-hidden="true"></canvas><div id="marks"></div></div>
   <button id="layer" type="button" aria-pressed="false" title="Switch map style">{i-layers}<span>Terrain</span>{i-down}</button>
@@ -29,10 +31,11 @@
   <div id="zoom">
     <div><button type="button" id="plus" aria-label="Zoom in" title="Zoom in">{i-plus}</button>
     <button type="button" id="minus" aria-label="Zoom out" title="Zoom out">{i-minus}</button></div>
-    <button type="button" id="fit" aria-label="Show all Washington" title="Show all Washington">{i-fit}</button>
+    <button type="button" id="fit" aria-label="Show all {region}" title="Show all {region}">{i-fit}</button>
   </div>
   <button id="area" type="button" class="action" hidden>Search this area</button>
-  <div class="legend"><span class="park">{i-park}State park</span><span class="rest">{i-rest}Rest area</span><span class="local">{i-local}Local</span><span class="shut">{i-closed}Closed</span></div>
+  <button id="mapkey" aria-controls="symbols" aria-expanded="false" type="button">{i-info} Key</button>
+  <div class="legend" id="symbols">{legend}<span class="shut">{i-closed}Closed</span></div>
   <div id="callout" hidden></div><a class="credits" href="data.html">Natural Earth / Mapzen</a>
   <div id="mapMessage" role="status" hidden></div>
 </section>
