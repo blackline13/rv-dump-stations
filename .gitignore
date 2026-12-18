@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.hallmark/
+.DS_Store
+Thumbs.db
+
