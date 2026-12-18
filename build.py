@@ -39,7 +39,7 @@ def price(s):
     usd=str(s['fee']) if isinstance(s['fee'],int) else format(s['fee'],'.2f')
     return '$'+usd+(' + pass' if s['state']=='WA' and s['kind']=='park' else '')
 def maps(s):
-    if s['state']=='OR' and s['kind']=='rest':
+    if s['accuracy']=='area':
         q=name(s)+', '+s['road']+', Oregon'
     elif s['kind']=='federal' or s['accuracy']=='station':
         q=f"{s['lat']},{s['lng']}"
@@ -52,7 +52,7 @@ def make(file,title,description,body,ld,kind='article',scripts='',region=''):
     records=regions[region].lower() if region else 'stations'
     can=base+('' if file=='index.html' else file)
     ld={'@context':'https://schema.org',**ld}
-    scripts+=f'<script defer src="{root}assets/app.js?v=2"></script>'
+    scripts+=f'<script defer src="{root}assets/app.js?v=3"></script>'
     put(file,f'''<!doctype html>
 <html lang="en-US"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -62,7 +62,7 @@ def make(file,title,description,body,ld,kind='article',scripts='',region=''):
 <link rel="alternate" type="application/json" href="{root}data/{records}.json" title="{regions[region]} RV station records">
 <link rel="sitemap" type="application/xml" href="{root}sitemap.xml">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{can}">
-<link href="{root}assets/style.css?v=2" rel="stylesheet">
+<link href="{root}assets/style.css?v=3" rel="stylesheet">
 <script type="application/ld+json">{js(ld)}</script>{scripts}</head>
 <body class="{kind}" data-region="{region}"><a href="#main" class="skip">Skip to content</a>{header(root,kind)}
 {body}
@@ -110,7 +110,7 @@ def home(state):
     legend=''.join(f'<span class="{k}">{icon(k)}{label}</span>' for k,label in keys.items() if k in types)
     latest=max(s['checked'] for s in collection)
     parts={'region':title,'regions':tabs,'num':str(len(collection)),'records':'\n'.join(row(s) for s in collection),
-           'fields':fields,'date':when(latest),'routes':route_links('',state),'legend':legend}
+           'fields':fields,'date':when(latest),'iso':latest,'routes':route_links('',state),'legend':legend}
     viewport=read('explore.html')
     for k,v in parts.items():viewport=viewport.replace('{'+k+'}',v)
     for k in paths:viewport=viewport.replace('{i-'+k+'}',icon(k))
@@ -123,7 +123,7 @@ def home(state):
     url=base+(pages[state] if state else '')
     desc=f'Explore {len(collection)} RV dump stations in {area}. Compare fees, day access, closures and highway locations with links to operator sources.'
     ld={'@type':'CollectionPage','name':heading,'dateModified':latest,'url':url,'mainEntity':listing(collection)}
-    scripts=''.join(f'<script defer src="assets/{n}.js?v=2"></script>' for n in ('roads','points','atlas'))
+    scripts=''.join(f'<script defer src="assets/{n}.js?v=3"></script>' for n in ('roads','points','atlas'))
     make(pages[state],heading+' | Map, fees and access',desc,viewport,ld,'home',scripts,state)
 def distance(a,b):
     d=math.radians
@@ -139,10 +139,11 @@ def detail(s):
     state=s['state']
     location=s['address']+(', near '+s['city']+', '+state if s['kind']=='rest' else '')
     place={'@type':'Place','name':name(s),'url':base+page(s),'address':{'@type':'PostalAddress','addressLocality':s['city'],'addressRegion':state,'addressCountry':'US'},'hasMap':maps(s)}
+    if s['accuracy']=='address':place['address']['streetAddress']=s['address'].split(',')[0]
     if s['lat'] and s['accuracy'] not in ('town','area'):
         place['geo']={'@type':'GeoCoordinates','latitude':s['lat'],'longitude':s['lng']}
     facts=[('Dump status',statuses[st]),('Day access',visits[s['access']]),('Dump fee',price(s)),('Hours',s['hours'] or 'Dump hours not published'),('Facility',kinds[s['kind']]),('Road',(' '.join(x for x in (s['road'],s['direction']) if x)) or 'See street address')]
-    place['additionalProperty']=[{'@type':'PropertyValue','name':a,'value':b} for a,b in facts[:4]]
+    place['additionalProperty']=[{'@type':'PropertyValue','name':a,'value':b} for a,b in facts]
     sources={s['source']:s['sourceName']}
     if s['extraSource']:
         u=s['extraSource']
@@ -151,8 +152,15 @@ def detail(s):
         sources.update({rate:'Park fees',passlist:'Pass rules and park list'})
     if state=='OR' and s['kind']=='park':
         sources[or_fees]='Oregon state park fees and access'
+        if 'parking' in (s['feeNote'] or ''):sources['https://stateparks.oregon.gov/index.cfm?do=visit.parking']='Oregon day-use parking'
     if s["feeNote"] and "Chelan PUD" in s["feeNote"]:sources["https://www.chelanpud.org/parks-and-recreation/day-use-parking-pass"]="Chelan PUD pass eligibility"
+    if state=='WA' and s['kind']=='park' and s['extraSource']!=winter:
+        sources.setdefault(winter,'Winter schedule')
+    if state=='WA' and s['kind']=='rest':
+        sources.setdefault(roads,'WSDOT rest areas')
     if s['locationSource']:sources.setdefault(s['locationSource'],'U.S. Forest Service inventory and fees' if 'apps.fs.usda.gov' in s['locationSource'] else 'Location reference')
+    if s['id'].startswith('or-camping-world-'):
+        sources['https://blog.campingworld.com/learn-to-rv/where-can-you-dump-your-rv-waste/']='Camping World dump policy'
     if s['id'].startswith('or-mazama-campground'):sources['https://www.nps.gov/crla/planyourvisit/fees.htm']='Park entrance fees'
     if s['id']=='or-sweet-home-rv-dump':sources['https://www.linncountyor.gov/media/50306#page=4']='County brochure'
     cite=''.join(link(url,label,True) for url,label in sources.items())
@@ -169,7 +177,7 @@ def detail(s):
     facts=''.join(f'<div><dt>{key}</dt><dd>{esc(val)}</dd></div>' for key,val in facts)
     route=''.join(f'<a class="action" href="../{route_path(state,r)}">View {r} guide</a>' for r in routes[state] if r in (s['road'] or '').split('/'))
     area='Only the town is mapped.' if s['accuracy']=='town' else 'Map pins mark approximate facility locations.'
-    if s['accuracy']=='area':area='This general rest area pin covers both directions. Use the eastbound entrance only.'
+    if s['accuracy']=='area':area='The marker is an approximate landmark. Use the eastbound rest area entrance only.'
     if s['accuracy']=='station':area='The pin uses Oregon State Parks dump station coordinates.'
     body=f'''{start(state=state)}<div class="title-row"><h1>{esc(name(s))}</h1>{bookmark(s)}</div>
     <p class="location">{icon("pin")}{esc(location)}</p>
@@ -256,7 +264,7 @@ def dataset():
     <div class="sources">{link(rate,'State park fees',True)}{link(passlist,'Pass coverage',True)}{link(winter,'Seasonal schedule',True)}{link(roads,'WSDOT rest areas',True)}</div>
     <p>Oregon State Parks charges $10 at participating dump stations. Other state parks currently have no dump fee. Day-use parking may cost extra. Read the park’s instructions before arrival.</p>
     <div class="sources">{link(or_fees,'Oregon State Parks FAQ',True)}{link(or_roads,'ODOT dump stations',True)}</div>
-    <h2>Using the map</h2><p>Markers show parks, facilities or approximate addresses. Records marked “station” use agency dump coordinates. A shared rest area pin marked “area” can cover both sides of a divided road. Check the facility address and road signs to find the inlet. Distance sorting uses straight lines. The regional map does not provide turn-by-turn navigation.</p>
+    <h2>Using the map</h2><p>Markers show parks, facilities or approximate addresses. Records marked “station” use agency dump coordinates. A pin marked “area” uses a nearby landmark. Check the direction of travel before taking an exit. Check the facility address and road signs to find the inlet. Distance sorting uses straight lines. The regional map does not provide turn-by-turn navigation.</p>
     <p>Saved stations stay in your browser. Near me uses your location only after permission and computes distances on your device. We do not send your coordinates to a map service. External links open third-party sites.</p>
     <h2>Using these records</h2><p>Each record includes a stable page URL, the source, the check date, the fee and any access notes. When quoting a price, include feeNote and access. Cite the station page with its check date and reconfirm the operator’s notice for travel today.</p>
     <p>To suggest a correction, include a station name and operator link in a {link('https://github.com/blackline13/rv-dump-stations/issues/new','public issue',True)}. Avoid sharing personal information.</p>

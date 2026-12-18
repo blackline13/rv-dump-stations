@@ -17,8 +17,14 @@ function save(id){
  if(saved.has(id))saved.delete(id);else saved.add(id);
  try{localStorage.setItem(key,JSON.stringify([...saved]))}catch{temporary=true}
  updateBookmarks();
- if(temporary){let msg=$('notice')||document.createElement('p');msg.hidden=false;msg.textContent='Storage is disabled. Bookmarks will last only on this page.';if(!msg.parentNode)$('main').prepend(msg)}
+ if(temporary){let msg=$('notice')||document.createElement('p');msg.id='notice';msg.hidden=false;msg.textContent='Storage is disabled. Bookmarks will last only on this page.';if(!msg.parentNode)$('main').prepend(msg)}
 }
+window.addEventListener('storage',event=>{
+ if(event.key!==key&&event.key!==null)return;
+ try{saved=new Set(JSON.parse(event.newValue||'[]'))}catch{return}
+ updateBookmarks();
+ if(document.body.classList.contains('home')&&onlySaved)render()
+});
 updateBookmarks();
 if(!document.body.classList.contains('home')){
  all('[data-save]').forEach(b=>b.onclick=()=>save(b.dataset.save));return
@@ -31,15 +37,30 @@ let filters={},onlySaved=p.get('saved')==='1',area=null,point=null,current=null,
 const norm=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'');
 const text=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function fmt(s){return s.name+(s.direction?' ('+s.direction.toLowerCase()+')':'')}
-function place(s){return fmt(s)+', '+s.city}
 function notice(t){$('notice').textContent=t;$('notice').hidden=!t}
+// Compare complete route numbers and directions, never digits in a street or ZIP code.
+function searchTerms(value){
+ const roads=[];
+ const rest=value.replace(/\b(interstate|i|u\.?s\.?|s\.?r\.?|wa|or|washington|oregon)\s*[- ]?\s*(\d{1,3}[a-z]?)\b/gi,(_,prefix,number)=>{
+  const part=norm(prefix);
+  const kind={interstate:'i',wa:'sr',washington:'sr',oregon:'or'}[part]||part;
+  roads.push(kind+number.toLowerCase());
+  return ' '
+ });
+ const words=rest.split(/[\s,]+/).map(norm).filter(Boolean);
+ const state={wa:'WA',washington:'WA',or:'OR',oregon:'OR'};
+ const ways={nb:'Northbound',sb:'Southbound',wb:'Westbound',eb:'Eastbound'};
+ const city=norm(rest)==='oregoncity'?'Oregon City':null;
+ return s=> (!city||s.city===city)&&roads.every(r=>s.highways.includes(r))&&words.every(w=>{
+  if(Object.hasOwn(state,w))return s.state===state[w];
+  if(Object.hasOwn(ways,w))return s.direction===ways[w];
+  return s.haystack.includes(w)
+ })
+}
+let matchesQuery=searchTerms('');
 function match(s,f=filters){
- const phrase=query.value.trim();
- if(/^oregon city$/i.test(phrase)&&s.city!=='Oregon City')return false;
- if(/^OR[ -]?[0-9]+$/i.test(phrase)&&!s.road?.split('/').some(r=>norm(r)===norm(phrase)))return false;
- const has=needle=>/^OR[ -]?[0-9]+$/i.test(phrase)||(/^(WA|OR|Washington|Oregon)$/i.test(needle)?[s.state,s.state==='WA'?'Washington':'Oregon'].some(t=>norm(t)===norm(needle)):s.haystack.includes(norm(needle)));
  return (!area||area.includes(s.id))&&(!onlySaved||saved.has(s.id))
-  &&query.value.trim().split(/\s+/).every(has)
+  &&matchesQuery(s)
   &&(!f.access||s.access===f.access)&&(!f.status||s.status===f.status)
   &&(!f.kind||s.kind===f.kind)&&(!f.way||s.direction===f.way)
   &&(!f.road||s.road?.split('/').includes(f.road))
@@ -86,14 +107,20 @@ function pick(item){
   }
  }else{
   current=item;
-  const row=rows.get(item.id);row.classList.add('selected');atlas.select(item);
-  if(!small())row.scrollIntoView({block:'nearest'});
+  const row=rows.get(item.id);row.classList.add('selected');
+  const panel=list.parentElement;
+  if(!small()){
+   const dy=row.getBoundingClientRect().top-panel.getBoundingClientRect().top;
+   if(dy<0||dy+row.offsetHeight>panel.clientHeight)panel.scrollTop+=dy-12;
+  }
   popup.insertAdjacentHTML('beforeend','<h2>'+text(fmt(item))+'</h2><p>'+text(item.address)+'</p><div class="meta">'+row.querySelector('.state').outerHTML+'<span class="price">'+text(item.price)+'</span></div><p>'+text(item.visit)+' · '+text(item.hours||'Confirm hours with the operator.')+'</p>'+(item.feeNote?'<p>'+text(item.feeNote)+'</p>':'')+'<div class="actions"><a class="primary action" href="stations/'+item.id+'.html">Station details</a><a class="action" target="_blank" rel="noopener noreferrer" href="'+text(item.maps)+'">'+icons.go+'Google Maps</a></div>')
+  atlas.select(item);
  }
  syncURL()
 }
 const atlas=makeAtlas(pick,ids=>{area=ids;render(false)});
 function render(fit=true){
+ matchesQuery=searchTerms(query.value);
  clearPick();
  const results=stations.filter(s=>match(s));
  const rule=sort.value;
@@ -126,28 +153,34 @@ function render(fit=true){
  atlas.show(results,fit&&results.length!==stations.length);
  syncURL();
 }
+let locationRequest=0;
 function reset(savedView=false){
+ locationRequest++;busy=false;$('near').disabled=false;$('near').removeAttribute('aria-busy');
  onlySaved=savedView;filters={};area=null;point=null;sort.value='';query.value='';
  notice('');mode(false);atlas.locate(null);atlas.reset();render()
 }
 function gps(){
  if(point){point=null;atlas.locate(null);sort.value='';notice('');render();return}
  if(busy)return;
+ const request=++locationRequest;
  const button=$('near');busy=true;button.setAttribute('aria-busy','true');button.disabled=true;
  function finish(){busy=false;button.disabled=false;button.removeAttribute('aria-busy')}
  function failed(){
+   if(locationRequest!==request)return;
    finish();sort.value='';mode(false);notice('Location unavailable. Allow location access or search by city.');render(false)
  }
  notice('Finding your location…');
  if(!navigator.geolocation)return failed();
  navigator.geolocation.getCurrentPosition(pos=>{
+   if(locationRequest!==request)return;
    finish();point=[pos.coords.latitude,pos.coords.longitude];sort.value='near';area=null;
    notice('Sorted by straight-line distance. Tap Near me again to turn off location.');render(false);atlas.locate(point)
  },failed,{timeout:11000,maximumAge:180000})
 }
 for(let s of stations){
  const li=rows.get(s.id);
- s.haystack=norm([s.name,s.city,s.state,s.state==='WA'?'Washington':'Oregon',s.address,s.road,s.direction,s.direction?s.direction.slice(0,1)+'B':'',s.kind].join(' '));
+ s.highways=(s.road||'').split('/').map(norm);
+ s.haystack=[s.name,s.city,s.address,s.road,s.direction,s.kind].filter(Boolean).map(norm).join(' ');
  li.querySelector('[data-save]').onclick=()=>{save(s.id);if(onlySaved)render()};
  li.querySelector('[data-pin]').onclick=()=>pick(s);
  li.onmouseenter=()=>atlas.highlight(s.id);li.onmouseleave=()=>atlas.highlight(null)
@@ -179,7 +212,7 @@ for(const sel of form.querySelectorAll('select')){
 }
 query.value=p.get('q')||'';sort.value=p.get('sort')||'';
 mode(p.get('view')==='map');render();
-if(p.has('station'))pick(stations.find(s=>s.id===p.get('station')));
-if(p.has('near')||sort.value==='near')gps()
+if(p.has('station'))pick(stations.find(s=>s.id===p.get('station')&&match(s)));
+if(p.get('near')==='1'||sort.value==='near')gps()
 })();
 

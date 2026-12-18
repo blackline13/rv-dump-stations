@@ -40,6 +40,8 @@ function makeAtlas(onPick,onArea) {
    canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);
    ctx.setTransform(d,0,0,d,0,0);
    if(pendingFit&&shown.length){pendingFit=false;focusResults();return}
+   const chosen=shown.find(s=>s.id===selected);
+   if(chosen){focusStation(chosen);return}
    draw();
  }
  function pack(){
@@ -52,6 +54,7 @@ function makeAtlas(onPick,onArea) {
        const first=sets[i];
        for(let j=sets.length-1;j>i;j--){
          const other=sets[j];
+         if(selected&&(first.rows[0].id===selected||other.rows[0].id===selected))continue;
          if(Math.hypot(first.x-other.x,first.y-other.y)<(w<530?48:51)){
            const na=first.rows.length,nb=other.rows.length;
            first.x=(first.x*na+other.x*nb)/(na+nb);first.y=(first.y*na+other.y*nb)/(na+nb);
@@ -158,6 +161,13 @@ function makeAtlas(onPick,onArea) {
      let xs=shown.map(s=>s.xy[0]),ys=shown.map(s=>s.xy[1]),x=Math.min(...xs),y=Math.min(...ys),dx=Math.max(...xs)-x,dy=Math.max(...ys)-y;
      center([x+dx/2,y+dy/2],Math.min(2.6,(w-110)/(dx||1),(h-200)/(dy||1)))
  }
+ function focusStation(s){
+   const scale=Math.max(2,z);
+   const popup=$('callout').getBoundingClientRect();
+   const available=popup.top-plane.getBoundingClientRect().top;
+   const target=clamp(available*.60,48,h*.5);
+   center([s.xy[0],s.xy[1]+(h/2-target)/scale],scale)
+ }
  function center(point,zoom){
    [cx,cy]=point;z=Math.max(zoom,floor);dirty=false;draw()
  }
@@ -214,8 +224,10 @@ function makeAtlas(onPick,onArea) {
      focusResults()
    }else{pendingFit=false;draw()}
  },select(s){
+   const hadSelection=!!selected;
    selected=s?.id||null;hover=null;
-   if(s){geometry();center([s.xy[0],s.xy[1]+(h<650?69:36)/Math.max(2,z)],Math.max(2,z))}
+   if(s){pendingFit=false;focusStation(s)}
+   else if(hadSelection)draw();
    else highlight(null)
  },locate(point){
    gps=point?project(...point):null;

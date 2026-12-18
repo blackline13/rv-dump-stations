@@ -347,3 +347,28 @@ dd{margin:var(--space-2xs) 0;font-weight:700;overflow-wrap:anywhere}
  .search input{font-size:14px}
  #mapkey{font-size:13px}
 }
+
+/* Keep the selected marker above the preview, including in a short viewport. */
+#callout{max-height:min(68%,calc(100% - 165px));overscroll-behavior:contain}
+@media(max-width:760px){
+ #callout{max-height:min(62%,calc(100% - 196px));padding:14px}
+ #callout h2{font-size:17px}
+ #callout p{font-size:13px}
+ #callout .actions{gap:6px}
+ #callout .action{font-size:13px;padding-inline:10px}
+}
+@media(max-height:530px) and (min-width:761px){
+ .workspace{min-height:280px}
+ .controls{padding-block:6px}
+ .controls>.title-row{display:none}
+ #regions,.controls .search{margin-top:4px}
+ .search input{height:36px}
+ .pills button{min-height:32px}
+ .controls .search{margin-bottom:6px}
+ #notice,#fee-info{font-size:12px;max-height:35px;overflow:auto;margin-top:5px}
+ #callout{max-height:calc(100% - 138px);padding:12px;bottom:16px}
+ #callout h2{font-size:16px}
+ #callout p{font-size:13px}
+ #zoom,#layer{top:12px}
+ #area{top:65px}
+}
