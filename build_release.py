@@ -71,6 +71,7 @@ def normalize(name, raw):
 
 
 def build_source():
+    global allowed_targets
     # Run the original generator and its verification suite away from docs/.
     # Only the three public verification assets are inputs from the old site.
     with tempfile.TemporaryDirectory(prefix='source-', dir=stage) as directory:
@@ -80,6 +81,8 @@ def build_source():
         shutil.copytree(root / 'assets', temp / 'assets', ignore=shutil.ignore_patterns('.DS_Store','Thumbs.db'))
         for program in ('build.py','verify.py'):
             subprocess.run([sys.executable, '-B', '-E', '-X', 'utf8', program], cwd=temp, check=True)
+        shutil.copyfile(root / 'targets.py',temp/'targets.py')
+        allowed_targets = json.loads(subprocess.check_output([sys.executable,'-B','-E','-X','utf8','targets.py'],cwd=temp))
         generated = temp / 'docs'
         data = {p.relative_to(generated).as_posix(): p.read_bytes()
                 for p in generated.rglob('*') if p.is_file() and p.name != '.nojekyll'}
@@ -287,6 +290,25 @@ def write_tree(folder, content):
 missing = set(legacy_names) - set(pages)
 assert not missing, f'Missing historical URLs, review before publishing: {sorted(missing)}'
 legacy = {name:make_redirect(name) for name in legacy_names}
+# Exclude public verification files from the Function to preserve the internal 200 rewrite.
+headers={
+ 'Content-Security-Policy':"default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'; frame-ancestors 'none'",
+ 'X-Content-Type-Options':'nosniff',
+ 'X-Frame-Options':'DENY',
+ 'Referrer-Policy':'strict-origin-when-cross-origin',
+ 'Permissions-Policy':'camera=(), microphone=(), payment=(), geolocation=(self)',
+ 'Strict-Transport-Security':'max-age=31536000',
+ 'X-RV-Release':'8',
+}
+files['_headers']=('/*\n'+''.join('  '+k+': '+v+'\n' for k,v in headers.items())).encode()
+files['_routes.json']=json.dumps(dict(version=1,include=['/*'],exclude=['/assets/*','/'+google,'/'+proof,'/'+key,'/BingSiteAuth.xml','/favicon.ico'])).encode()
+routes=sorted(set(pages.values())|{'/'+k for k in files if k.startswith(('sitemap','data/')) or k in ['robots.txt','llms.txt']})
+assert len(allowed_targets['station'])==len(station_urls)
+worker=(root/'edge'/'worker.js').read_text('utf8')
+for keyname,value in [('ROUTES',routes),('TARGETS',allowed_targets),('HEADERS',headers)]:
+    worker=once(worker,'__RV_'+keyname+'__',json.dumps(value,ensure_ascii=True,separators=(',',':')))
+assert '__RV_' not in worker and 'env.RV_WRITE_V8' in worker and 'rv_owner' not in worker
+files['_worker.js']=worker.encode('utf8')
 assert len(files) <= 1000 and max(map(len,files.values())) < 25 * 1024**2
 out, redirects = stage / 'dist', stage / 'legacy-docs'
 validate_output(out, files)

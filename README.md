@@ -52,10 +52,14 @@ The [trip guides](https://rvdumpfinder.pages.dev/guides) combine city comparison
 
 The published site sends visitor-approved observations to a private Supabase review queue. Review reports against operator sources. A GitHub draft is available for offline copies, JavaScript-free browsers and unconfirmed delivery. Posting a GitHub issue requires sign-in and makes it public. No report directly changes the catalog.
 
-The collector accepts an anonymous insert through a publishable key. It checks dates, amounts and target identifiers against the directory. Private tables contain unlinked daily event totals and structured visit reports. The site cannot read these tables. The [privacy page](https://rvdumpfinder.pages.dev/privacy) lets visitors enable counters, turn them off and export local totals. Both local and remote counters default to off. They require an explicit choice on the current origin. Older preferences never enable them. Global Privacy Control, Do Not Track and inaccessible storage block collection. Confirmed visit reports remain independent of this setting. Search Console and Bing Webmaster Tools provide separate external search reports.
+The browser submits same-origin events to the Pages Function. A server-only credential authorizes validated writes. Browser access to private metrics and reports is not granted. Event totals represent actions, not unique people.
 
 When adding new IDs or filters, run `python targets.py` and refresh the private allowlist. Review the hosted migration history before changing the backend. The optional collector is limited to the production site in the browser code. A static copy needs no secret keys.
 
 ## Local service listings
 
 The directory is informational. It does not accept bookings or payments. Unpaid service searches open Google Maps. The empty `partners.json` file keeps commercial placements off. For an approved placement the generator requires the exact state code, city, name, HTTPS website, category (campground, pump or rental) and type (sponsored or affiliate). Verify the operator, placement terms, hosting policy and required disclosures before activating any link. Listings are labeled and kept separate from the station rankings.
+
+## Pages deployment (v8)
+Run python build_release.py. The output includes _worker.js, _routes.json and _headers. Deploy the dist directory with Pages advanced mode. Configure the write-only RV_WRITE_V8 secret in production outside Git. Never bundle credentials or owner reports. Keep fail-open static asset delivery enabled.
+Browser counters are opt-in. One trusted interaction on an opted-in page is evidence of activity, not proof of identity. Automated requests are reported separately. A named crawler is only network-matched when its address is within the corresponding published ranges. Missing lists and failures downgrade the result to name only. No crawler receives special access.

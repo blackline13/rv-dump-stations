@@ -1,13 +1,12 @@
 'use strict';
 (()=>{
- // Browser publishable key. The database permits validated submissions only.
- const url='https://udhtbbagodazuuvbtzvz.supabase.co/rest/v1/trip_inbox',key='sb_publishable_VmmVkgSTDwBYuoxF1zfp5w_cfwJvpUm';
+ const url='/rv-events';
  const live=location.origin==='https://blackline13.github.io'&&location.pathname.startsWith('/rv-dump-stations/');
  async function send(record){
    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),10000);
    try{
      const response=await fetch(url,{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',
-       headers:{apikey:key,'Content-Type':'application/json',Prefer:'return=minimal'},
+       headers:{'Content-Type':'application/json'},
        body:JSON.stringify(record),keepalive:true,signal:controller.signal});
      await response.text();
      return response.status===201||response.status===204
@@ -31,7 +30,8 @@
  }
  function count(action,subject='all'){
    if(blocked())return;
-   if(live&&!navigator.webdriver)void send({event:action,subject});
+   if(live&&!navigator.webdriver)void send({event:action,subject,consent:true,
+     ...(action==='engaged'?{path:location.pathname}:{})});
    const day=new Date().toISOString().slice(0,10),key=action+'/'+subject;
    const rows=totals();
    for(const d of Object.keys(rows))if(d<new Date(Date.now()-89*86400000).toISOString().slice(0,10))delete rows[d];
@@ -54,6 +54,16 @@
    if(referral!=='internal')count('entry',referral);
    if(station)count('station',station);
  }
+ // One page with a trusted interaction, never a unique visitor ID.
+ let engaged=false;
+ function engagement(e){
+   if(engaged||!e.isTrusted||document.visibilityState!=='visible'||navigator.webdriver||blocked())return;
+   if(e.target?.closest?.('#controls')||e.ctrlKey||e.metaKey||e.altKey||e.repeat)return;
+   if(e.type==='keydown'&&!['Enter',' ','Tab','ArrowDown','ArrowUp','PageDown','PageUp'].includes(e.key))return;
+   engaged=true;
+   count('engaged',source());
+ }
+ for(const type of ['pointerdown','keydown','click','wheel'])document.addEventListener(type,engagement,{capture:true,passive:true});
  const q=el('query');
  if(q){
    const terms=new Map();
