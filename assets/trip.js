@@ -1,5 +1,18 @@
 'use strict';
 (()=>{
+ // Browser publishable key. The database permits validated submissions only.
+ const url='https://udhtbbagodazuuvbtzvz.supabase.co/rest/v1/trip_inbox',key='sb_publishable_VmmVkgSTDwBYuoxF1zfp5w_cfwJvpUm';
+ const live=location.origin==='https://blackline13.github.io'&&location.pathname.startsWith('/rv-dump-stations/');
+ async function send(record){
+   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),10000);
+   try{
+     const response=await fetch(url,{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',
+       headers:{apikey:key,'Content-Type':'application/json',Prefer:'return=minimal'},
+       body:JSON.stringify(record),keepalive:true,signal:controller.signal});
+     await response.text();
+     return response.status===201||response.status===204
+   }catch{return false}finally{clearTimeout(timer)}
+ }
  const el=id=>document.getElementById(id);
  const totalsKey='rv-trip-totals-v1',choice='rv-trip-disabled-v1';
  const browserBlock=navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true;
@@ -11,6 +24,7 @@
  }
  function count(action,subject='all'){
    if(blocked())return;
+   if(live&&!navigator.webdriver)void send({event:action,subject});
    const day=new Date().toISOString().slice(0,10),key=action+'/'+subject;
    const rows=totals();
    for(const d of Object.keys(rows))if(d<new Date(Date.now()-89*86400000).toISOString().slice(0,10))delete rows[d];
@@ -71,7 +85,7 @@
      el('opt').textContent=blocked()?'Enable counters':'Disable and clear counters';
      el('opt').disabled=browserBlock;
      el('download-counts').hidden=blocked();
-     el('opt-status').textContent=browserBlock?'Your browser’s privacy signal is respected.':blocked()?'Counters are off or local storage is unavailable.':'Local counters are on. Totals expire after 90 days.'
+     el('opt-status').textContent=browserBlock?'Your browser’s privacy signal is respected.':blocked()?'Counters are off or local storage is unavailable.':'Counters are on. Downloads include this browser only.'
    };
    el('opt').onclick=()=>{
      try{const disable=!blocked();localStorage.setItem(choice,disable?'yes':'no');if(disable)localStorage.removeItem(totalsKey)}catch{}
@@ -92,7 +106,16 @@
  const part=t=>today.find(x=>x.type===t).value;
  visit.max=part('year')+'-'+part('month')+'-'+part('day');
  visit.min=new Date(Date.parse(visit.max)-365*86400000).toISOString().slice(0,10);
- let picked;
+ let picked,working=false;
+ const mode=el('report-mode');
+ if(live)mode.textContent='Send a visit report without an account. Your report goes to our private review queue.';
+ const submit=form.querySelector('[type=submit]');
+ function lock(on){
+   working=on;
+   for(const control of [submit,visit,el('cancel-report'),fee])control.disabled=on;
+   if(!on)fee.disabled=picked?.dataset.report!=='fee';
+   for(const b of buttons)b.setAttribute('aria-disabled',String(on))
+ }
  const select=b=>{
    picked=b;form.hidden=!b;result.replaceChildren();
    for(const btn of buttons)btn.setAttribute('aria-pressed',String(btn===b));
@@ -104,7 +127,7 @@
    (amount?fee:visit).focus({preventScroll:true});
    form.scrollIntoView({block:'nearest'})
  };
- buttons.forEach(b=>b.onclick=e=>{if(!e.metaKey&&!e.ctrlKey){e.preventDefault();select(b)}});
+ buttons.forEach(b=>b.onclick=e=>{if(working){e.preventDefault();return}if(!e.metaKey&&!e.ctrlKey){e.preventDefault();select(b)}});
  el('cancel-report').onclick=()=>{const btn=picked;select(null);btn.focus()};
  form.oninput=()=>result.replaceChildren();
  form.onsubmit=e=>{
@@ -113,7 +136,25 @@
    const line=labels[type]+(type==='fee'?' $'+fee.valueAsNumber.toFixed(2):'')+' on '+visit.value;
    const url=new URL(picked.href);
    url.searchParams.set('body','Station ID '+station+'\n'+line+'\n'+document.querySelector('link[rel=canonical]').href+'\n\nOptional operator reference\nPlease omit personal information.');
-   const a=document.createElement('a');a.target='_blank';a.rel='noopener noreferrer';a.href=url.href;a.textContent='Continue to GitHub';
+   const a=document.createElement('a');a.target='_blank';a.rel='noopener noreferrer';a.href=url.href;a.textContent='Open public GitHub draft';
+   if(live){
+     const record={event:type,subject:station,visited:visit.value};
+     if(type==='fee')record.fee=fee.valueAsNumber;
+     const confirm=document.createElement('button');confirm.className='action primary';confirm.type='button';confirm.textContent='Send report';
+     result.replaceChildren(line+'. ',confirm);
+     confirm.onclick=async()=>{
+       if(working)return;
+       lock(true);result.textContent='Sending report…';
+       const accepted=await send(record);lock(false);
+       if(accepted){
+         select(null);form.reset();result.textContent='Thank you. Your report was received for review. It will not change the listing automatically.';
+       }else{
+         result.replaceChildren('Delivery could not be confirmed. Try again later or use a public issue. A GitHub account is required. ',a)
+       }
+       result.scrollIntoView({block:'nearest'})
+     };
+     result.scrollIntoView({block:'nearest'});confirm.focus({preventScroll:true});return
+   }
    result.replaceChildren(line+'. ',a,' to post publicly. Your report has not been sent yet.');
    result.scrollIntoView({block:'nearest'});
    a.focus({preventScroll:true});

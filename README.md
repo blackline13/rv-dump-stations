@@ -2,7 +2,7 @@
 
 [Explore the directory](https://blackline13.github.io/rv-dump-stations/) or [download the records](https://blackline13.github.io/rv-dump-stations/data.html).
 
-An independent, free regional directory. The map, fonts, filters and data ship with the site. No API key, account or database server is required for visitors.
+An independent, free regional directory. The map, fonts, filters and data ship with the site. Browsing works offline after download. The hosted site uses an optional Supabase collector for visit reports and aggregate statistics.
 
 Choose [California](https://blackline13.github.io/rv-dump-stations/california.html), [Oregon](https://blackline13.github.io/rv-dump-stations/oregon.html) or [Washington](https://blackline13.github.io/rv-dump-stations/washington.html) for a state-specific map and route guides. Downloads under `data/` use the file names `stations`, `washington`, `oregon` and `california` with CSV, JSON and GeoJSON extensions. A free dump listing can still have parking or access conditions.
 
@@ -36,9 +36,11 @@ The [trip guides](https://blackline13.github.io/rv-dump-stations/guides.html) co
 
 ## Corrections and privacy
 
-Visitor reports open a draft on GitHub. Visitors choose whether to post publicly. Review new issues against current operator information before changing the station record. The directory never updates status automatically from a report.
+The published site sends visitor-approved observations to a private Supabase review queue. Review reports against operator sources. A GitHub draft is available for offline copies, JavaScript-free browsers and unconfirmed delivery. Posting a GitHub issue requires sign-in and makes it public. No report directly changes the catalog.
 
-The counters on the [privacy page](https://blackline13.github.io/rv-dump-stations/privacy.html) remain local to each browser. No analytics server or third-party tracker is configured. A download represents that browser only. Search Console and Bing Webmaster Tools are separate owner reports for external search activity.
+The collector accepts an anonymous insert through a publishable key. It checks dates, amounts and target identifiers against the directory. Private tables contain unlinked daily event totals and structured visit reports. The site cannot read these tables. The [privacy page](https://blackline13.github.io/rv-dump-stations/privacy.html) provides an opt-out and local export. Search Console and Bing Webmaster Tools provide separate external search reports.
+
+When adding new IDs or filters, run `python targets.py` and refresh the private allowlist. Review the hosted migration history before changing the backend. The optional collector is limited to the production site in the browser code. A static copy needs no secret keys.
 
 ## Local service listings
 

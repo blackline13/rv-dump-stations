@@ -56,7 +56,7 @@ def make(file,title,description,body,ld,kind='article',scripts='',region=''):
     records=regions[region].lower() if region else 'stations'
     can=base+('' if file=='index.html' else file)
     ld={'@context':'https://schema.org',**ld}
-    scripts+=f'<script defer src="{root}assets/trip.js?v=5"></script><script defer src="{root}assets/app.js?v=5"></script>'
+    scripts+=f'<script defer src="{root}assets/trip.js?v=6"></script><script defer src="{root}assets/app.js?v=6"></script>'
     put(file,f'''<!doctype html>
 <html lang="en-US"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -66,7 +66,7 @@ def make(file,title,description,body,ld,kind='article',scripts='',region=''):
 <link rel="alternate" type="application/json" href="{root}data/{records}.json" title="{regions[region]} RV station records">
 <link rel="sitemap" type="application/xml" href="{root}sitemap.xml">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{can}">
-<link href="{root}assets/style.css?v=5" rel="stylesheet"><link href="{root}assets/trip.css?v=5" rel="stylesheet">
+<link href="{root}assets/style.css?v=6" rel="stylesheet"><link href="{root}assets/trip.css?v=6" rel="stylesheet">
 <script type="application/ld+json">{js(ld)}</script>{scripts}</head>
 <body class="{kind}" data-region="{region}"><a href="#main" class="skip">Skip to content</a>{header(root,kind)}
 {body}
@@ -134,7 +134,7 @@ def home(state):
     url=base+(pages[state] if state else '')
     desc=f'Explore {len(collection)} RV dump stations in {area}. Compare fees, day access, closures and highway locations with links to operator sources.'
     ld={'@type':'CollectionPage','name':heading,'dateModified':latest,'url':url,'mainEntity':listing(collection)}
-    scripts=''.join(f'<script defer src="assets/{n}.js?v=5"></script>' for n in ('roads','points','atlas'))
+    scripts=''.join(f'<script defer src="assets/{n}.js?v=6"></script>' for n in ('roads','points','atlas'))
     make(pages[state],heading+' | Map, fees and access',desc,viewport,ld,'home',scripts,state)
 def distance(a,b):
     d=math.radians
