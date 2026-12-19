@@ -14,6 +14,32 @@ assert urls==[u.text for u in ElementTree.parse(root/'sitemap.xml').iter('{http:
 pages={s['id']:s for s in rows}
 assert len(pages)==len(rows)
 assert set(s['state'] for s in rows)==set(guides.states)
+# The state maps and the site pages must partition the canonical URL set exactly.
+origin=urls[0]
+ns='{http://www.sitemaps.org/schemas/sitemap/0.9}'
+assert origin.endswith('/') and origin.startswith('https://')
+def read_map(name,parent,child):
+    path=root/name
+    assert 0<path.stat().st_size<52428800
+    xml=ElementTree.parse(path).getroot()
+    assert xml.tag==ns+parent and 0<len(xml)<=50000
+    result=[x.findtext(ns+'loc') for x in xml if x.tag==ns+child]
+    assert len(result)==len(xml) and len(set(result))==len(xml)
+    assert all(u.startswith(origin) and len(u)<2048 and not urlsplit(u).fragment for u in result)
+    return result
+
+sections=read_map('sitemap-index.xml','sitemapindex','sitemap')
+expected={code.lower():{origin+'stations/'+s['id']+'.html' for s in rows if s['state']==code} for code in guides.states}
+expected['pages']={url for url in urls if not url.startswith(origin+'stations/')}
+assert set(sections)=={origin+'sitemap-'+key+'.xml' for key in expected}
+seen=set()
+for key,group in expected.items():
+    part=set(read_map('sitemap-'+key+'.xml','urlset','url'))
+    assert part==group and not part.intersection(seen)
+    seen.update(part)
+assert seen==set(urls)
+print('Grouped sitemap verified', {key:len(group) for key,group in expected.items()})
+
 class Links(HTMLParser):
     def __init__(self):
         super().__init__()

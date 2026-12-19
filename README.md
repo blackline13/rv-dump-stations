@@ -13,6 +13,10 @@ Choose [California](https://blackline13.github.io/rv-dump-stations/california.ht
 3. Open `docs/index.html` or run `python -m http.server 8080 --bind 127.0.0.1 --directory docs` locally. Check search, directions, source links, closures and totals before committing the source and updated `docs` together.
 4. GitHub Pages serves the `docs` directory on the main branch. For a different site address, change the base URL and the public issue link in `build.py`, then rebuild.
 
+## Sitemap checks
+
+The existing XML and text feeds list all canonical HTML pages. The additional [sitemap index](https://blackline13.github.io/rv-dump-stations/sitemap-index.xml) separates station pages for WA, OR and CA from maps, guides and other site pages. All four files sit at the project root. Submit the index once to monitor discovery by group. The build regenerates each file from the same data. Run python verify.py to check coverage and uniqueness before publishing.
+
 ## Data conventions
 
 Keep the Search Console HTML verification file, BingSiteAuth.xml and the IndexNow verification file in the published project root. The build leaves them in place. Both sitemap.xml and its plain-text counterpart sitemap.txt use the same list of canonical URLs. Notify IndexNow only about changed URLs on future updates.

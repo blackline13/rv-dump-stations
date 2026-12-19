@@ -264,6 +264,30 @@ def export(stem,records):
     features=[{'type':'Feature','geometry':{'type':'Point','coordinates':[s['lng'],s['lat']]} if s['lat'] else None,'properties':s} for s in data]
     put(f'data/{stem}.geojson',js({'type':'FeatureCollection','features':features}))
     return data
+def grouped_sitemaps(urls):
+    """Keep the original feeds intact. Publish one diagnostic index with disjoint parts."""
+    from xml.etree import ElementTree as ET
+    namespace='http://www.sitemaps.org/schemas/sitemap/0.9'
+    index=ET.Element('sitemapindex',xmlns=namespace)
+    station_state={page(row):row['state'] for row in rows}
+    groups={'pages':[],**{code.lower():[] for code in by_state}}
+    for path,_ in urls:
+        groups[station_state.get(path,'pages').lower()].append(path)
+
+    def publish(filename,tree):
+        ET.indent(tree, space='  ')
+        put(filename,ET.tostring(tree,encoding='utf-8',xml_declaration=True).decode()+'\n')
+
+    for group,paths_in_group in groups.items():
+        assert 0<len(paths_in_group)<=50000
+        filename=f'sitemap-{group}.xml'
+        tree=ET.Element('urlset',xmlns=namespace)
+        for path in paths_in_group:
+            ET.SubElement(ET.SubElement(tree,'url'),'loc').text=base+path
+        publish(filename,tree)
+        ET.SubElement(ET.SubElement(index,'sitemap'),'loc').text=base+filename
+    publish('sitemap-index.xml',index)
+
 def dataset():
     data=export('stations',rows)
     downloads={'csv':'text/csv','json':'application/json','geojson':'application/geo+json'}
@@ -304,13 +328,14 @@ def dataset():
     <h2>Using these records</h2><p>Each record includes a stable page URL, the source, the check date, the fee and any access notes. When quoting a price, include feeNote and access. Cite the station page with its check date and reconfirm the operator’s notice for travel today.</p>
     <p>To suggest a correction, include a station name and operator link in a {link('https://github.com/blackline13/rv-dump-stations/issues/new','public issue',True)}. Avoid sharing personal information.</p>
     <h2>Map credits</h2><p>Roads, water and boundaries from {link('https://www.naturalearthdata.com/','Natural Earth',True)}. Terrain from {link('https://registry.opendata.aws/terrain-tiles/','Mapzen Terrain Tiles',True)}. United States 3DEP and global GMTED2010 and SRTM data courtesy of the U.S. Geological Survey. Global ETOPO1 terrain data from NOAA. Canada terrain data contains information licensed under the Open Government Licence for Canada. {link('https://github.com/tilezen/joerd/blob/master/docs/attribution.md','Full terrain credits',True)}.</p>
-    <p>{link('sitemap.xml','Sitemap')} &nbsp; {link('assets/manrope-OFL.txt','Manrope font license')}</p>{end('')}'''
+    <p>{link('sitemap.xml','Sitemap')} &nbsp; {link('sitemap-index.xml','Sitemaps by state')} &nbsp; {link('assets/manrope-OFL.txt','Manrope font license')}</p>{end('')}'''
     make('data.html','Washington, Oregon and California RV dump station data and sources',ld['description'],body,ld,'data')
     urls=[('',last),('data.html',last)]
     urls+=[(path,last) for path in new_pages]
     urls+=[(pages[k],last) for k in by_state]
     urls+=[(route_path(state,r),last) for state in routes for r in routes[state]]
     urls+=[(page(s),s['checked']) for s in rows]
+    grouped_sitemaps(urls)
     put('sitemap.txt',''.join(base+p+'\n' for p,_ in urls))
     put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{base}{p}</loc><lastmod>{d}</lastmod></url>\n' for p,d in urls)+'</urlset>\n')
     put('llms.txt','# Washington, Oregon and California RV Dump Stations\n\n> Independent directory for Washington, Oregon and California. A dated snapshot, not live availability. Always keep dates, access limits, price conditions and closed status with each record. Cite the station URL and its operator source.\n\n## Directory\n\n'+''.join(f'- [{n}]({base}{p})\n' for n,p in [('Trip guides','guides.html'),('California I-5 by direction','routes/california-i-5.html'),('California map and station pages','california.html'),('California records','data/california.json'),('Oregon map and station pages','oregon.html'),('Washington map and station pages','washington.html'),('Oregon records','data/oregon.json'),('Washington records','data/washington.json'),('Methodology and source notes','data.html'),('All records','data/stations.json'),('Sitemap','sitemap.xml')])+'\n## Trip planning\n\nPotable water refers to the facility. Verify tank fill rules. Read lengthNote to distinguish campsite limits from dump lane access. Empty fields are unconfirmed.\n\n'+''.join(f'- [{path[7:-5].replace("-", " ").title()}]({base}{path})\n' for path in new_pages if path.startswith('guides/'))+'\n## Station pages\n\n'+''.join(f'- [{name(s)}, {s["city"]}, {s["state"]}]({s["url"]})\n' for s in data))

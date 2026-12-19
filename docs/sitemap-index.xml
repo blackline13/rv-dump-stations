@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://blackline13.github.io/rv-dump-stations/sitemap-pages.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://blackline13.github.io/rv-dump-stations/sitemap-wa.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://blackline13.github.io/rv-dump-stations/sitemap-or.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://blackline13.github.io/rv-dump-stations/sitemap-ca.xml</loc>
+  </sitemap>
+</sitemapindex>
