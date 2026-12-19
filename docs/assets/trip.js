@@ -14,9 +14,16 @@
    }catch{return false}finally{clearTimeout(timer)}
  }
  const el=id=>document.getElementById(id);
- const totalsKey='rv-trip-totals-v1',choice='rv-trip-disabled-v1';
- const browserBlock=navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true;
- const blocked=()=>{try{return browserBlock||localStorage.getItem(choice)==='yes'}catch{return true}};
+ const totalsKey='rv-trip-totals-v1',choice='rv-trip-consent-v2',legacy='rv-trip-disabled-v1';
+ // Storage is origin-specific. A missing preference (including after a move)
+ // or an older opt-out flag can never constitute permission.
+ function privacyState(){
+   if(navigator.doNotTrack==='1'||window.doNotTrack==='1'||navigator.globalPrivacyControl===true)return 'signal';
+   try{
+     return localStorage.getItem(choice)==='yes'&&localStorage.getItem(legacy)!=='yes'?'on':'off'
+   }catch{return 'unavailable'}
+ }
+ const blocked=()=>privacyState()!=='on';
  const clean=t=>t.toLowerCase().replace(/[^a-z0-9]/g,'');
  const station=el('report')?.dataset.stop;
  function totals(){
@@ -42,9 +49,11 @@
    if(host&&host===location.hostname)return 'internal';
    return host?'other':'unattributed'
  }
- const referral=source();
- if(referral!=='internal')count('entry',referral);
- if(station)count('station',station);
+ if(!blocked()){
+   const referral=source();
+   if(referral!=='internal')count('entry',referral);
+   if(station)count('station',station);
+ }
  const q=el('query');
  if(q){
    const terms=new Map();
@@ -61,7 +70,14 @@
      if(!word)return;
      count(el('empty').hidden?'search':'empty-search',terms.get(word)||'other')
    }
-   q.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(finish,1300)});
+   function cancelSearch(){clearTimeout(timer);timer=0}
+   window.addEventListener('storage',e=>{
+     if(e.key===null||e.key===choice||e.key===legacy)cancelSearch()
+   });
+   q.addEventListener('input',()=>{
+     cancelSearch();
+     if(!blocked())timer=setTimeout(finish,1300)
+   });
    q.addEventListener('change',finish);
    q.addEventListener('keydown',e=>{if(e.key==='Enter')finish()});
    window.addEventListener('pagehide',finish);
@@ -81,17 +97,46 @@
  });
  if(el('controls')){
    el('controls').hidden=false;
-   const refresh=()=>{
-     el('opt').textContent=blocked()?'Enable counters':'Disable and clear counters';
-     el('opt').disabled=browserBlock;
-     el('download-counts').hidden=blocked();
-     el('opt-status').textContent=browserBlock?'Your browser’s privacy signal is respected.':blocked()?'Counters are off or local storage is unavailable.':'Counters are on. Downloads include this browser only.'
+   const opt=el('opt'),status=el('opt-status');
+   function refresh(){
+     const state=privacyState(),enabled=state==='on';
+     opt.textContent=enabled?'Disable and clear counters':'Enable counters';
+     opt.disabled=state==='signal'||state==='unavailable';
+     el('download-counts').hidden=!enabled;
+     status.textContent={
+       on:'Counters are on. Downloads include this browser only.',
+       off:'Counters are off. You can use the whole directory without enabling them.',
+       signal:'Counters are off because your browser has a privacy signal enabled.',
+       unavailable:'Counters are off because browser storage is unavailable.'
+     }[state]
+   }
+   opt.onclick=()=>{
+     const state=privacyState();
+     if(state==='signal'||state==='unavailable')return refresh();
+     const enable=state==='off';
+     try{
+       if(enable){
+         localStorage.removeItem(legacy);
+         localStorage.setItem(choice,'yes')
+       }else{
+         localStorage.removeItem(choice);
+         localStorage.removeItem(totalsKey);
+         localStorage.setItem(legacy,'yes');
+         localStorage.setItem(choice,'no')
+       }
+       refresh()
+     }catch{
+       try{localStorage.removeItem(choice)}catch{}
+       refresh();
+       status.textContent=blocked()?'Counters are off. This browser could not save all changes.':'Unable to change counters. Clear this site’s data in your browser.'
+     }
    };
-   el('opt').onclick=()=>{
-     try{const disable=!blocked();localStorage.setItem(choice,disable?'yes':'no');if(disable)localStorage.removeItem(totalsKey)}catch{}
-     refresh()
-   };
+   window.addEventListener('pageshow',refresh);
+   window.addEventListener('storage',e=>{
+     if(e.key===null||e.key===choice||e.key===legacy)refresh()
+   });
    el('download-counts').onclick=()=>{
+     if(blocked())return refresh();
      const a=document.createElement('a');
      const url=URL.createObjectURL(new Blob([JSON.stringify(totals(),null,2)],{type:'application/json'}));
      a.href=url;a.download='rv-local-totals.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)

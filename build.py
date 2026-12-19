@@ -56,7 +56,7 @@ def make(file,title,description,body,ld,kind='article',scripts='',region=''):
     records=regions[region].lower() if region else 'stations'
     can=base+('' if file=='index.html' else file)
     ld={'@context':'https://schema.org',**ld}
-    scripts+=f'<script defer src="{root}assets/trip.js?v=6"></script><script defer src="{root}assets/app.js?v=6"></script>'
+    scripts+=f'<script defer src="{root}assets/trip.js?v=7"></script><script defer src="{root}assets/app.js?v=6"></script>'
     put(file,f'''<!doctype html>
 <html lang="en-US"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
