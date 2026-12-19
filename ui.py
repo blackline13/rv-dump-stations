@@ -37,6 +37,9 @@ paths={
  'external':'M14 4h6v6m-9 3 9-9M9 5H4v15h15v-5',
  'download':'M5 15v5h14v-5M12 3v12l-5-5m5 5 5-5',
  'layers':'M2 8l10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5',
+ 'guides':'M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15M5 9h4M5 13h4M15 9h4M15 13h4',
+ 'sun':'M12 3v2M12 19v2M3 12h2M19 12h2M5.5 5.5L7 7M17 17l1.5 1.5M5.5 18.5L7 17M17 7l1.5-1.5M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0',
+ 'phone':'M5 3h4l2 5-2.5 2a12 12 0 0 0 5.5 5.5l2-2.5 5 2v4q0 2-2 2C10 21 3 14 3 5Q3 3 5 3z',
  'tag':'M3 3h9l10 10-9 9L3 12zM7.5 7.5h.2',
  'tick':'M5 12l5 5L20 6'
 }
@@ -55,6 +58,7 @@ def header(root='',mode='home'):
       <nav aria-label="Main">
       <a href="{home}" id="explore" class="{'active' if mode=='home' else ''}" aria-label="Explore">{icon("map")}<span>Explore</span></a>
       <a href="{home}?saved=1" id="saved" aria-label="Saved stations">{icon("book")}<span>Saved</span><b hidden></b></a>
+      <a href="{root}guides.html" id="guides" class="{'active' if mode=='guides' else ''}" aria-label="Trip guides" title="Trip guides">{icon('guides')}<span>Guides</span></a>
       <a href="{about}" class="{'active' if mode=='data' else ''}" aria-label="Data and sources">{icon("data")}<span>Data &amp; sources</span></a>
       </nav>{find}
     </div></header>'''

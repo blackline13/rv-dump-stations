@@ -24,6 +24,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=599+Franklin+St+NE%2C+Olympia%2C+WA+98501&benchmark=Public_AR_Current&format=json",
     "id": "lott-rv-dump-station",
+    "phone": "360-664-2333",
+    "phoneLabel": "LOTT station inquiries",
+    "potable": "no",
+    "waterNote": "The washdown tap is for rinsing and cleaning spills only. Never use it to fill a drinking water tank.",
+    "allDay": false,
+    "lengthNote": null,
+    "arrival": "The gate closes automatically after each vehicle exits. Round-the-clock card access is for approved commercial accounts only.",
+    "visitSources": "https://www.lottcleanwater.org/rv-dump-station/",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/lott-rv-dump-station.html"
   },
   {
@@ -51,6 +59,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/elma-sr-8-eastbound",
     "id": "elma-rest-area-eastbound",
+    "phone": "360-357-2600",
+    "phoneLabel": "WSDOT Olympic Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/elma-sr-8-eastbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/elma-rest-area-eastbound.html"
   },
   {
@@ -78,6 +94,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/camano-island-state-park",
     "id": "camano-island-state-park",
+    "phone": "360-387-3031",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Winter taps are at campsite 2 and by the cabin restrooms. Most other taps close November 1 to April 1.",
+    "allDay": false,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/camano-island-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/camano-island-state-park.html"
   },
   {
@@ -105,6 +129,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1600+Oyster+Bay+Ave+S%2C+Bremerton%2C+WA&benchmark=Public_AR_Current&format=json",
     "id": "bremerton-wastewater-treatment-plant",
+    "phone": "360-473-5400",
+    "phoneLabel": "Treatment plant",
+    "potable": "no",
+    "waterNote": "The rinse tap supplies non-potable water only. Bring your own drinking water.",
+    "allDay": false,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.bremertonwa.gov/532/RV-Dump-Station",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/bremerton-wastewater-treatment-plant.html"
   },
   {
@@ -132,6 +164,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/gee-creek-i-5-northbound",
     "id": "gee-creek-rest-area-northbound",
+    "phone": "360-905-2000",
+    "phoneLabel": "WSDOT Southwest Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/gee-creek-i-5-northbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/gee-creek-rest-area-northbound.html"
   },
   {
@@ -159,6 +199,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/ike-kinswa-state-park",
     "id": "ike-kinswa-state-park",
+    "phone": "360-983-3402",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The dump spigot shuts off in winter. Ask about the separate winter water supply nearby.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 60 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/ike-kinswa-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/ike-kinswa-state-park.html"
   },
   {
@@ -186,6 +234,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/nason-creek-us-2-multidirectional",
     "id": "nason-creek-rest-area",
+    "phone": "509-667-3000",
+    "phoneLabel": "WSDOT North Central Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/nason-creek-us-2-multidirectional | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/nason-creek-rest-area.html"
   },
   {
@@ -213,6 +269,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=404+N+Havana+St%2C+Spokane%2C+WA+99202&benchmark=Public_AR_Current&format=json",
     "id": "spokane-county-fair-expo-center",
+    "phone": "509-477-2770",
+    "phoneLabel": "Fairgrounds office",
+    "potable": null,
+    "waterNote": null,
+    "allDay": false,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.spokanecounty.gov/3845/Camp-at-the-Fairgrounds",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/spokane-county-fair-expo-center.html"
   },
   {
@@ -240,6 +304,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=14405+179th+Ave+SE%2C+Monroe%2C+WA+98272&benchmark=Public_AR_Current&format=json",
     "id": "evergreen-fair-park-rv-1",
+    "phone": "360-805-6700",
+    "phoneLabel": "Fair park office",
+    "potable": null,
+    "waterNote": null,
+    "allDay": false,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.evergreenfair.org/203/Plan-Your-Stay",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/evergreen-fair-park-rv-1.html"
   },
   {
@@ -267,6 +339,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/smokey-point-i-5-northbound",
     "id": "smokey-point-rest-area-northbound",
+    "phone": "206-440-4000",
+    "phoneLabel": "WSDOT Northwest Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/smokey-point-i-5-northbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/smokey-point-rest-area-northbound.html"
   },
   {
@@ -294,6 +374,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/smokey-point-i-5-southbound",
     "id": "smokey-point-rest-area-southbound",
+    "phone": "206-440-4000",
+    "phoneLabel": "WSDOT Northwest Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/smokey-point-i-5-southbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/smokey-point-rest-area-southbound.html"
   },
   {
@@ -321,6 +409,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/indian-john-hill-i-90-eastbound",
     "id": "indian-john-hill-rest-area-eastbound",
+    "phone": "509-577-1600",
+    "phoneLabel": "WSDOT South Central Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/indian-john-hill-i-90-eastbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/indian-john-hill-rest-area-eastbound.html"
   },
   {
@@ -348,6 +444,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/indian-john-hill-i-90-westbound",
     "id": "indian-john-hill-rest-area-westbound",
+    "phone": "509-577-1600",
+    "phoneLabel": "WSDOT South Central Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/indian-john-hill-i-90-westbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/indian-john-hill-rest-area-westbound.html"
   },
   {
@@ -375,6 +479,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/prosser-i-82-multidirectional",
     "id": "prosser-rest-area",
+    "phone": "509-577-1600",
+    "phoneLabel": "WSDOT South Central Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/prosser-i-82-multidirectional | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/prosser-rest-area.html"
   },
   {
@@ -402,6 +514,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/vernita-sr-24-multidirectional",
     "id": "vernita-rest-area",
+    "phone": "509-577-1600",
+    "phoneLabel": "WSDOT South Central Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/vernita-sr-24-multidirectional | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/vernita-rest-area.html"
   },
   {
@@ -429,6 +549,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/gee-creek-i-5-southbound",
     "id": "gee-creek-rest-area-southbound",
+    "phone": "360-905-2000",
+    "phoneLabel": "WSDOT Southwest Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/gee-creek-i-5-southbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/gee-creek-rest-area-southbound.html"
   },
   {
@@ -456,6 +584,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/schrag-i-90-eastbound",
     "id": "schrag-rest-area-eastbound",
+    "phone": "509-324-6000",
+    "phoneLabel": "WSDOT Eastern Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/schrag-i-90-eastbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/schrag-rest-area-eastbound.html"
   },
   {
@@ -483,6 +619,14 @@
     "accuracy": "site",
     "locationSource": "https://data.wsdot.wa.gov/arcgis/rest/services/Shared/FacilitiesData/MapServer/8",
     "id": "selah-creek-rest-area-westbound",
+    "phone": "509-577-1600",
+    "phoneLabel": "WSDOT South Central Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/selah-creek-i-82-westbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/selah-creek-rest-area-westbound.html"
   },
   {
@@ -510,6 +654,14 @@
     "accuracy": "site",
     "locationSource": "https://data.wsdot.wa.gov/arcgis/rest/services/Shared/FacilitiesData/MapServer/8",
     "id": "selah-creek-rest-area-eastbound",
+    "phone": "509-577-1600",
+    "phoneLabel": "WSDOT South Central Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/selah-creek-i-82-eastbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/selah-creek-rest-area-eastbound.html"
   },
   {
@@ -537,6 +689,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/fields-spring-state-park",
     "id": "fields-spring-state-park",
+    "phone": "509-256-3332",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Use the campground restroom for winter water from mid-October to mid-April.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "Winter park office hours are Friday 2 to 5 pm and Saturday and Sunday noon to 3 pm.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/fields-spring-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/fields-spring-state-park.html"
   },
   {
@@ -564,6 +724,14 @@
     "accuracy": "address",
     "locationSource": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Address_Points_from_National_Address_Database_view/FeatureServer/0/query?where=Add_Number%3D2401+AND+StNam_Full%3D%27STUCK+RIVER+Drive%27&geometry=-122.2%2C47.2752%2C-122.194%2C47.2812&geometryType=esriGeometryEnvelope&inSR=4326&outFields=Add_Number%2CStNam_Full%2CPost_City%2CLandmkName%2CLatitude%2CLongitude&outSR=4326&f=json",
     "id": "game-farm-wilderness-park",
+    "phone": "253-931-3043",
+    "phoneLabel": "Campground reservations",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "Check in with the camp host on arrival. When the host is away, use the number posted on the host stand.",
+    "visitSources": "https://www.cityofauburnwa.gov/city_hall/parks_arts_recreation/facility_rentals/campground",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/game-farm-wilderness-park.html"
   },
   {
@@ -591,6 +759,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/battle-ground-lake-state-park",
     "id": "battle-ground-lake-state-park",
+    "phone": "360-687-4621",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Water access is limited in winter at drive-in sites 1 to 34. Ask about filling an RV before arrival.",
+    "allDay": null,
+    "lengthNote": "The campground accommodates RVs and combinations up to 35 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/battle-ground-lake-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/battle-ground-lake-state-park.html"
   },
   {
@@ -618,6 +794,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/belfair-state-park",
     "id": "belfair-state-park",
+    "phone": "360-275-0668",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Water normally stays on year-round. Extended freezes can interrupt service.",
+    "allDay": null,
+    "lengthNote": "The Tree Loop camping guidance lists an 18 ft limit for trailers and motorhomes. Confirm dump access separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/belfair-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/belfair-state-park.html"
   },
   {
@@ -645,6 +829,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/larrabee-state-park",
     "id": "larrabee-state-park",
+    "phone": "360-676-2093",
+    "phoneLabel": "Park office",
+    "potable": null,
+    "waterNote": "Water lines are being replaced through June 2027. Bring water and check current access.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/larrabee-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/larrabee-state-park.html"
   },
   {
@@ -672,6 +864,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/birch-bay-state-park",
     "id": "birch-bay-state-park",
+    "phone": "360-371-2800",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The winter schedule lists water near the Loop B restrooms. Confirm the tap location with park staff.",
+    "allDay": null,
+    "lengthNote": "The campground accommodates RVs and combinations up to 60 ft. Confirm clearance at the dump separately.",
+    "arrival": "Loop A closes September 16 to May 14. Check at Loop B for winter access.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/birch-bay-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/birch-bay-state-park.html"
   },
   {
@@ -699,6 +899,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/bridgeport-state-park",
     "id": "bridgeport-state-park",
+    "phone": "509-686-7231",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The winter water supply is near the trailer dump. Other taps may be off.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/bridgeport-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/bridgeport-state-park.html"
   },
   {
@@ -726,6 +934,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/dosewallips-state-park",
     "id": "dosewallips-state-park",
+    "phone": "360-796-4415",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park lists a winter water supply by the dump from November 15 to March 31.",
+    "allDay": null,
+    "lengthNote": "The campground accommodates RVs and combinations up to 40 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/dosewallips-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/dosewallips-state-park.html"
   },
   {
@@ -753,6 +969,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/seaquest-state-park",
     "id": "seaquest-state-park",
+    "phone": "360-644-5235",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Winter water is available near the dump. Other taps can close during freezes from November to April.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 50 ft. Confirm clearance at the dump separately.",
+    "arrival": "Sites 32 to 54 and 57 to 76 are closed October 1 to May 1. Call to check the dump approach.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/seaquest-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/seaquest-state-park.html"
   },
   {
@@ -780,6 +1004,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1501+Rice+Rd%2C+Chehalis%2C+WA+98532&benchmark=Public_AR_Current&format=json",
     "id": "stan-hedwall-rv-park",
+    "phone": "360-748-0271",
+    "phoneLabel": "City parks office",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.ci.chehalis.wa.us/parksandrecreation/park/stan-hedwall-rv-park | https://www.ci.chehalis.wa.us/parksandrecreation/page/sports-complex-tournaments",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/stan-hedwall-rv-park.html"
   },
   {
@@ -807,6 +1039,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/lake-chelan-state-park",
     "id": "lake-chelan-state-park",
+    "phone": "509-687-3710",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Look near the restrooms and campsite 21 for winter water.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/lake-chelan-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/lake-chelan-state-park.html"
   },
   {
@@ -834,6 +1074,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/rasar-state-park",
     "id": "rasar-state-park",
+    "phone": "360-826-3942",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Water stays on at the dump during the November 1 to April 1 campground shutoff.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/rasar-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/rasar-state-park.html"
   },
   {
@@ -861,6 +1109,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/sun-lakes-dry-falls-state-park",
     "id": "sun-lakes-dry-falls-state-park",
+    "phone": "509-632-5583",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Ask at the welcome station for winter water. Campground taps can close in mid-October.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 65 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/sun-lakes-dry-falls-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/sun-lakes-dry-falls-state-park.html"
   },
   {
@@ -888,6 +1144,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/lincoln-rock-state-park",
     "id": "lincoln-rock-state-park",
+    "phone": "509-884-8702",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Frost-free drinking water taps are beside the dump near the entrance and across from site 34 in Loop 2.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 65 ft. Confirm clearance at the dump separately.",
+    "arrival": "The campground closes November 1 to March 13. Check with the office before approaching the dump.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/lincoln-rock-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/lincoln-rock-state-park.html"
   },
   {
@@ -915,6 +1179,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/lake-easton-state-park",
     "id": "lake-easton-state-park",
+    "phone": "509-656-2586",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Winter water is in the day-use area while the regular campgrounds are closed.",
+    "allDay": null,
+    "lengthNote": "Some campsites fit 60 ft RVs. Vehicles over 20 ft must park in the boat launch lot.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/lake-easton-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/lake-easton-state-park.html"
   },
   {
@@ -942,6 +1214,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/steamboat-rock-state-park",
     "id": "steamboat-rock-state-park",
+    "phone": "509-633-1304",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "For winter water, go to the Bay Loop restroom opposite the cabins.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 50 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/steamboat-rock-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/steamboat-rock-state-park.html"
   },
   {
@@ -969,6 +1249,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2415+Canyon+Rd%2C+Ellensburg%2C+WA+98926&benchmark=Public_AR_Current&format=json",
     "id": "ellensburg-wastewater-treatment-plant",
+    "phone": "509-962-7277",
+    "phoneLabel": "City sewer division",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.kittitasvalleyeventcenter.com/p/facility-rental/rv-camping | https://ci.ellensburg.wa.us/m/directory/department?did=28",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/ellensburg-wastewater-treatment-plant.html"
   },
   {
@@ -996,6 +1284,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/schafer-state-park",
     "id": "schafer-state-park",
+    "phone": "360-482-3852",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Use the frost-free tap by the East Campground restrooms. Water at the dump can be off in freezing weather.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/schafer-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/schafer-state-park.html"
   },
   {
@@ -1023,6 +1319,14 @@
     "accuracy": "site",
     "locationSource": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Address_Points_from_National_Address_Database_view/FeatureServer/0/query?where=LandmkName%3D%27Entiat+City+Park%27&geometry=-120.2219%2C47.6648%2C-120.2159%2C47.6708&geometryType=esriGeometryEnvelope&inSR=4326&outFields=Add_Number%2CStNam_Full%2CPost_City%2CLandmkName%2CLatitude%2CLongitude&outSR=4326&f=json",
     "id": "entiat-city-park",
+    "phone": "509-784-1500",
+    "phoneLabel": "City of Entiat",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.chelanpud.org/parks-and-recreation/our-parks/parks-with-camping/entiat-city-park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/entiat-city-park.html"
   },
   {
@@ -1050,6 +1354,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/dash-point-state-park",
     "id": "dash-point-state-park",
+    "phone": "253-661-4955",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park lists drinking water. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": "The campground accommodates RVs and combinations up to 32 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/dash-point-state-park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/dash-point-state-park.html"
   },
   {
@@ -1077,6 +1389,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/bogachiel-state-park",
     "id": "bogachiel-state-park",
+    "phone": "360-374-6356",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Clallam County lists drinking water and rinse water. The park lists a winter supply by the dump and near site 12.",
+    "allDay": null,
+    "lengthNote": "The county dump guide lists a 40 ft limit. The campground also limits RV combinations to 40 ft.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/bogachiel-state-park | https://parks.wa.gov/find-activities/winter-schedule | https://www.clallamcountywa.gov/DocumentCenter/View/4906/RV-Dump-Station-Brochure-PDF#page=1",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/bogachiel-state-park.html"
   },
   {
@@ -1104,6 +1424,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/south-whidbey-state-park",
     "id": "south-whidbey-state-park",
+    "phone": "360-678-4519",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Drinking water is near the amphitheater by the back parking lot. Water shuts off November through March.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/south-whidbey-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/south-whidbey-state-park.html"
   },
   {
@@ -1131,6 +1459,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/maryhill-state-park",
     "id": "maryhill-state-park",
+    "phone": "509-773-3145",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park lists its only winter water supply at the dump. Verify the drinking tap before filling.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 60 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/maryhill-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/maryhill-state-park.html"
   },
   {
@@ -1158,6 +1494,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/grayland-beach-state-park",
     "id": "grayland-beach-state-park",
+    "phone": "360-267-4301",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The winter schedule lists water service in the park. Check for flooding before driving to a campsite.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 60 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/grayland-beach-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/grayland-beach-state-park.html"
   },
   {
@@ -1185,6 +1529,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/ocean-city-state-park",
     "id": "ocean-city-state-park",
+    "phone": "360-289-3553",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park lists drinking water and fresh water at the dump. Confirm which tap is safe for tank fills.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/ocean-city-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/ocean-city-state-park.html"
   },
   {
@@ -1212,6 +1564,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/cape-disappointment-state-park",
     "id": "cape-disappointment-state-park",
+    "phone": "360-642-3078",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Campground water and sewer service run year-round. A tank-fill point at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": "The campground accommodates RVs and combinations up to 45 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/cape-disappointment-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/cape-disappointment-state-park.html"
   },
   {
@@ -1239,6 +1599,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/lake-sammamish-state-park",
     "id": "lake-sammamish-state-park",
+    "phone": "425-455-7010",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Some taps close between Labor Day and Memorial Day. Check which drinking water taps are on.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/lake-sammamish-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/lake-sammamish-state-park.html"
   },
   {
@@ -1266,6 +1634,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/penrose-point-state-park",
     "id": "penrose-point-state-park",
+    "phone": "253-884-2514",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Water stays on in open camping loops except during freezes.",
+    "allDay": null,
+    "lengthNote": "Most campsite parking spaces are 35 ft long. The campground roads are narrow and winding.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/penrose-point-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/penrose-point-state-park.html"
   },
   {
@@ -1293,6 +1669,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/lake-sylvia-state-park",
     "id": "lake-sylvia-state-park",
+    "phone": "360-249-3621",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park lists drinking water and fresh water at the dump. Confirm which tap is safe for tank fills.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/lake-sylvia-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/lake-sylvia-state-park.html"
   },
   {
@@ -1320,6 +1704,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/bay-view-state-park",
     "id": "bay-view-state-park",
+    "phone": "360-757-0227",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park identifies potable water at the dump during the November 1 to April 1 campground shutoff.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 50 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/bay-view-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/bay-view-state-park.html"
   },
   {
@@ -1347,6 +1739,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/fort-flagler-historical-state-park",
     "id": "fort-flagler-historical-state-park",
+    "phone": "360-385-1259",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Winter water is at campsite 82 in the lower campground from mid-November through March.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/fort-flagler-historical-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/fort-flagler-historical-state-park.html"
   },
   {
@@ -1374,6 +1774,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/deception-pass-state-park",
     "id": "deception-pass-state-park",
+    "phone": "360-675-3767",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Quarry Pond campsite taps close in winter. Its restrooms and showers keep water service.",
+    "allDay": null,
+    "lengthNote": "The West Beach parking area restricts vehicles over 25 ft. The dump is at a separate location.",
+    "arrival": "The North Beach access road and parking lot close from November through March.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/deception-pass-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/deception-pass-state-park.html"
   },
   {
@@ -1401,6 +1809,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/millersylvania-state-park",
     "id": "millersylvania-state-park",
+    "phone": "360-753-1519",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Winter water is near the dump and at hookup sites from November through March.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "The winter schedule lists sites 1 to 7 and 226 to 248 as open year-round.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/millersylvania-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/millersylvania-state-park.html"
   },
   {
@@ -1428,6 +1844,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/beebe-bridge-state-park",
     "id": "beebe-bridge-state-park",
+    "phone": "509-436-1985",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The potable water tap and dump are across from the welcome booth. Check access during the winter campground closure.",
+    "allDay": null,
+    "lengthNote": "Campsites range from 30 to 90 ft, with 23 pull-through sites. Dump lane length is unconfirmed.",
+    "arrival": "Overnight campers can dump at no extra charge. Other visitors pay $5 per use.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/beebe-bridge-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/beebe-bridge-state-park.html"
   },
   {
@@ -1455,6 +1879,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/potholes-state-park",
     "id": "potholes-state-park",
+    "phone": "509-346-2759",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The winter notice directs visitors to the park office near the entrance. Check there before using a tap by the dump.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 50 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/potholes-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/potholes-state-park.html"
   },
   {
@@ -1482,6 +1914,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/pacific-beach-state-park",
     "id": "pacific-beach-state-park",
+    "phone": "360-276-4297",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park lists drinking water and fresh water at the dump. Confirm which tap is safe for tank fills.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/pacific-beach-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/pacific-beach-state-park.html"
   },
   {
@@ -1509,6 +1949,14 @@
     "accuracy": "site",
     "locationSource": "https://services8.arcgis.com/noCZ2SM2C0rVag8y/ArcGIS/rest/services/County_Parks/FeatureServer/0/query?where=NAME%3D%27Salt+Creek+Recreation+Area%27&outFields=NAME%2CAddress&outSR=4326&f=json",
     "id": "salt-creek-recreation-area",
+    "phone": "360-928-3441",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The county dump guide lists drinking water and rinse water. Park tap access is limited from October through April.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.clallamcountywa.gov/Facilities/Facility/Details/Salt-Creek-Recreation-Area-26 | https://www.clallamcountywa.gov/DocumentCenter/View/4906/RV-Dump-Station-Brochure-PDF#page=1",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/salt-creek-recreation-area.html"
   },
   {
@@ -1536,6 +1984,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/manchester-state-park",
     "id": "manchester-state-park",
+    "phone": "360-871-4065",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The winter schedule lists water near the dump. Other campground taps close from early November through March.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "The lower camping loop at sites 25 to 49 closes November through March. Check the route to the dump before entering.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/manchester-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/manchester-state-park.html"
   },
   {
@@ -1563,6 +2019,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/fort-townsend-historical-state-park",
     "id": "fort-townsend-historical-state-park",
+    "phone": "360-385-3595",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Water shuts off October 3 to April 1. Call before relying on a spring fill.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 40 ft. Confirm clearance at the dump separately.",
+    "arrival": "The campground closes October through March even though the day-use restroom stays open.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/fort-townsend-historical-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/fort-townsend-historical-state-park.html"
   },
   {
@@ -1590,6 +2054,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/fort-worden-historical-state-park",
     "id": "fort-worden-historical-state-park",
+    "phone": "360-344-4412",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Winter water is near Beach Campground site 24. The Upper Forest loop closes through March 15.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 75 ft. Confirm clearance at the dump separately.",
+    "arrival": "Check the approach during the Upper Forest loop closure from October 31 to March 15.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/fort-worden-historical-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/fort-worden-historical-state-park.html"
   },
   {
@@ -1617,6 +2089,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/kanaskat-palmer-state-park",
     "id": "kanaskat-palmer-state-park",
+    "phone": "360-886-0148",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Winter water is near the dump and site 31. Other taps may close from November to April.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 50 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/kanaskat-palmer-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/kanaskat-palmer-state-park.html"
   },
   {
@@ -1644,6 +2124,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/paradise-point-state-park",
     "id": "paradise-point-state-park",
+    "phone": "360-263-2350",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The winter schedule lists water service. Confirm where to fill an RV at the park.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 40 ft. Confirm clearance at the dump separately.",
+    "arrival": "The first and middle loops have drive-in sites year-round. The back loop closes October 16 to April 14.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/paradise-point-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/paradise-point-state-park.html"
   },
   {
@@ -1671,6 +2159,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=52804+Rockport+Park+Rd%2C+Rockport%2C+WA+98283&benchmark=Public_AR_Current&format=json",
     "id": "howard-miller-steelhead-park",
+    "phone": "360-853-8808",
+    "phoneLabel": "Park office",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://classic.skagitcountywa.gov/ParksAndRecreation/Documents/misc/Parks/HowardMiller/HMSP%20BROCHURE.pdf#page=2",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/howard-miller-steelhead-park.html"
   },
   {
@@ -1698,6 +2194,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/scenic-beach-state-park",
     "id": "scenic-beach-state-park",
+    "phone": "360-830-5079",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The winter schedule lists water near the dump. Other campground taps close from early November through March.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "The upper camping loop at sites 26 to 50 closes November through March. Ask about the route to the dump.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/scenic-beach-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/scenic-beach-state-park.html"
   },
   {
@@ -1725,6 +2229,14 @@
     "accuracy": "site",
     "locationSource": "https://services8.arcgis.com/noCZ2SM2C0rVag8y/ArcGIS/rest/services/County_Parks/FeatureServer/0/query?where=NAME%3D%27Dungeness+Recreation+Area%27&outFields=NAME%2CAddress&outSR=4326&f=json",
     "id": "dungeness-recreation-area",
+    "phone": "360-683-5847",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The county dump guide lists drinking and rinse water for summer. Park tap access is limited October through April.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "The county dump guide lists summer service. Ask the park about off-season dumping before visiting.",
+    "visitSources": "https://www.clallamcountywa.gov/Facilities/Facility/Details/Dungeness-Recreation-Area-2 | https://www.clallamcountywa.gov/DocumentCenter/View/4906/RV-Dump-Station-Brochure-PDF#page=1",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/dungeness-recreation-area.html"
   },
   {
@@ -1752,6 +2264,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/sequim-bay-state-park",
     "id": "sequim-bay-state-park",
+    "phone": "360-683-4235",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park directs visitors to site 3 for winter water. Check the labels before filling an RV tank.",
+    "allDay": null,
+    "lengthNote": "The campground accommodates RVs and combinations up to 40 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/sequim-bay-state-park | https://parks.wa.gov/find-activities/winter-schedule | https://www.clallamcountywa.gov/DocumentCenter/View/4906/RV-Dump-Station-Brochure-PDF#page=1",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/sequim-bay-state-park.html"
   },
   {
@@ -1779,6 +2299,14 @@
     "accuracy": "address",
     "locationSource": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Address_Points_from_National_Address_Database_view/FeatureServer/0/query?where=Add_Number%3D121+AND+StNam_Full%3D%27FIEST+Road%27&geometry=-122.7111%2C46.3229%2C-122.7051%2C46.3289&geometryType=esriGeometryEnvelope&inSR=4326&outFields=Add_Number%2CStNam_Full%2CPost_City%2CLandmkName%2CLatitude%2CLongitude&outSR=4326&f=json",
     "id": "harry-gardner-park",
+    "phone": "360-577-3030",
+    "phoneLabel": "County parks",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.co.cowlitz.wa.us/1277/Harry-Gardner-Park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/harry-gardner-park.html"
   },
   {
@@ -1806,6 +2334,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/wenatchee-confluence-state-park",
     "id": "wenatchee-confluence-state-park",
+    "phone": "509-664-6373",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park directs campers to the frost-free tank-fill valve beside the Loop 2 restroom in winter.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 65 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/wenatchee-confluence-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/wenatchee-confluence-state-park.html"
   },
   {
@@ -1833,6 +2369,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/twenty-five-mile-creek-state-park",
     "id": "twenty-five-mile-creek-state-park",
+    "phone": "509-687-3610",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Check water access after the winter closure. The park lists an April 1 reopening, weather permitting.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/twenty-five-mile-creek-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/twenty-five-mile-creek-state-park.html"
   },
   {
@@ -1860,6 +2404,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/conconully-state-park",
     "id": "conconully-state-park",
+    "phone": "509-826-7408",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Water and the dump shut down October 31 to April 6. Spring service depends on weather.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 75 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/conconully-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/conconully-state-park.html"
   },
   {
@@ -1887,6 +2439,14 @@
     "accuracy": "site",
     "locationSource": "https://snohomishcountywa.gov/facilities/facility/details/Whitehorse-Campground-190",
     "id": "whitehorse-regional-park-campground",
+    "phone": "360-435-7772",
+    "phoneLabel": "Parks administration",
+    "potable": null,
+    "waterNote": "Water is shut off during the November through March campground closure.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://snohomishcountywa.gov/facilities/facility/details/Whitehorse-Campground-190",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/whitehorse-regional-park-campground.html"
   },
   {
@@ -1914,6 +2474,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/lewis-and-clark-trail-state-park",
     "id": "lewis-and-clark-trail-state-park",
+    "phone": "509-337-6457",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The dump and potable water both depend on the weather. Confirm spring service before visiting.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "Winter office hours are Tuesday and Thursday 10 am to 2 pm, weather permitting.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/lewis-and-clark-trail-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/lewis-and-clark-trail-state-park.html"
   },
   {
@@ -1941,6 +2509,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/brooks-memorial-state-park",
     "id": "brooks-memorial-state-park",
+    "phone": "509-773-4611",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Hookup sites have water from mid-April to late October. Confirm tank-fill access at the park.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/brooks-memorial-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/brooks-memorial-state-park.html"
   },
   {
@@ -1968,6 +2544,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/spencer-spit-state-park",
     "id": "spencer-spit-state-park",
+    "phone": "360-468-2251",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Water and the dump shut down November 1 to March 1.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/spencer-spit-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/spencer-spit-state-park.html"
   },
   {
@@ -1995,6 +2579,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/columbia-hills-historical-state-park",
     "id": "columbia-hills-historical-state-park",
+    "phone": "509-773-3145",
+    "phoneLabel": "East Columbia Gorge office",
+    "potable": "yes",
+    "waterNote": "The Horsethief Lake campground and day-use area close November through March. Bring water for trail visits.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/columbia-hills-historical-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/columbia-hills-historical-state-park.html"
   },
   {
@@ -2022,6 +2614,14 @@
     "accuracy": "address",
     "locationSource": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Address_Points_from_National_Address_Database_view/FeatureServer/0/query?where=Add_Number%3D9006+AND+StNam_Full%3D%27SILVER+LAKE+Road%27&geometry=-122.0716%2C48.9685%2C-122.0656%2C48.9745&geometryType=esriGeometryEnvelope&inSR=4326&outFields=Add_Number%2CStNam_Full%2CPost_City%2CLandmkName%2CLatitude%2CLongitude&outSR=4326&f=json",
     "id": "silver-lake-park-maple-creek",
+    "phone": "360-778-5850",
+    "phoneLabel": "Park office",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "Bring your camping receipt for the fee waiver. Maple Creek has four pull-through campsites.",
+    "visitSources": "https://www.whatcomcounty.us/3518/Camping-at-Silver-Lake-Park | https://www.whatcomcounty.us/3517/Silver-Lake-Park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/silver-lake-park-maple-creek.html"
   },
   {
@@ -2049,6 +2649,14 @@
     "accuracy": "site",
     "locationSource": "https://snohomishcountywa.gov/Facilities/Facility/Details/Evergreen-State-Fairground-RV-Sites-93",
     "id": "evergreen-fair-park-rv-2",
+    "phone": "360-805-6700",
+    "phoneLabel": "Fair park office",
+    "potable": null,
+    "waterNote": "RV-2 water service shuts down November 1 through March 31.",
+    "allDay": false,
+    "lengthNote": "RV-2 campsites fit RVs up to 42 ft, including 24 pull-through spaces. Dump lane clearance is unconfirmed.",
+    "arrival": null,
+    "visitSources": "https://www.evergreenfair.org/203/Plan-Your-Stay",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/evergreen-fair-park-rv-2.html"
   },
   {
@@ -2076,6 +2684,14 @@
     "accuracy": "site",
     "locationSource": "https://www.grantcountywa.gov/Facilities/Facility/Details/Cascade-Park-Campground-50",
     "id": "cascade-campground",
+    "phone": "509-764-3805",
+    "phoneLabel": "Parks maintenance",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.cityofml.com/facilities/facility/details/Cascade-Campground-60 | https://www.cityofml.com/Directory/Home/DepartmentListing?DID=16",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/cascade-campground.html"
   },
   {
@@ -2103,6 +2719,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/riverside-state-park",
     "id": "riverside-state-park",
+    "phone": "509-465-5064",
+    "phoneLabel": "Park office",
+    "potable": null,
+    "waterNote": "Bring water to Nine Mile. The park reports no potable water there. Bowl and Pitcher water shuts off in winter.",
+    "allDay": null,
+    "lengthNote": "The Bowl and Pitcher campground has a maximum site length of 45 ft. Dump lane length is unconfirmed.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/riverside-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/riverside-state-park.html"
   },
   {
@@ -2130,6 +2754,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/moran-state-park",
     "id": "moran-state-park",
+    "phone": "360-376-2326",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Water by the park office is available in winter. The dump and campground water close November through March.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 45 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/moran-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/moran-state-park.html"
   },
   {
@@ -2157,6 +2789,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/daroga-state-park",
     "id": "daroga-state-park",
+    "phone": "509-784-0229",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Water shuts off in mid-October ahead of the winter closure.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/daroga-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/daroga-state-park.html"
   },
   {
@@ -2184,6 +2824,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/alta-lake-state-park",
     "id": "alta-lake-state-park",
+    "phone": "509-923-2473",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park lists winter water by the office. Confirm access during the seasonal closure.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 38 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/alta-lake-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/alta-lake-state-park.html"
   },
   {
@@ -2211,6 +2859,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/curlew-lake-state-park",
     "id": "curlew-lake-state-park",
+    "phone": "509-775-3592",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Campground water can shut off in mid-October. The winter campsites have no utilities.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 45 ft. Confirm clearance at the dump separately.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/curlew-lake-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/curlew-lake-state-park.html"
   },
   {
@@ -2238,6 +2894,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/potlatch-state-park",
     "id": "potlatch-state-park",
+    "phone": "360-877-5361",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park notice and winter schedule disagree about winter water by the dump. Bring water and call ahead.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/potlatch-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/potlatch-state-park.html"
   },
   {
@@ -2265,6 +2929,14 @@
     "accuracy": "site",
     "locationSource": "https://snohomishcountywa.gov/facilities/facility/details/wenberg-county-park-62",
     "id": "wenberg-county-park",
+    "phone": "360-652-7417",
+    "phoneLabel": "Park office",
+    "potable": null,
+    "waterNote": "Campground water is shut off during winter operations. Bring water for self-contained camping.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.snohomishcountywa.gov/m/NewsFlash/home/detail/3130 | https://snohomishcountywa.gov/Facilities/Facility/Details/Wenberg-County-Park-62",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/wenberg-county-park.html"
   },
   {
@@ -2292,6 +2964,14 @@
     "accuracy": "site",
     "locationSource": "https://discoverlewiscounty.com/outdoors/kemp-olson-memorial-park/",
     "id": "kemp-olson-memorial-park",
+    "phone": "360-864-4564",
+    "phoneLabel": "Toledo City Hall",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.toledowa.us/1356/Kemp-Olson-Park-Details",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/kemp-olson-memorial-park.html"
   },
   {
@@ -2319,6 +2999,14 @@
     "accuracy": "address",
     "locationSource": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Address_Points_from_National_Address_Database_view/FeatureServer/0/query?where=Add_Number%3D18+AND+StNam_Full%3D%27PARK+ROAD+Road%27&geometry=-121.534%2C45.9926%2C-121.528%2C45.9986&geometryType=esriGeometryEnvelope&inSR=4326&outFields=Add_Number%2CStNam_Full%2CPost_City%2CLandmkName%2CLatitude%2CLongitude&outSR=4326&f=json",
     "id": "guler-mt-adams-county-park",
+    "phone": "509-773-4616",
+    "phoneLabel": "Public Works",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.klickitatcounty.gov/Facilities/Facility/Details/Guler-Mt-Adams-County-Park-3",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/guler-mt-adams-county-park.html"
   },
   {
@@ -2346,6 +3034,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/twin-harbors-state-park",
     "id": "twin-harbors-state-park",
+    "phone": "360-268-9717",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The winter schedule lists water in the park even while the dump is closed November through April.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 35 ft. The park warns that larger RVs may have difficulty in the campground.",
+    "arrival": "Bring cash or a check when the welcome station is closed from September 16 to May 14.",
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/twin-harbors-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/twin-harbors-state-park.html"
   },
   {
@@ -2373,6 +3069,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/pearrygin-lake-state-park",
     "id": "pearrygin-lake-state-park",
+    "phone": "509-996-2370",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "Campground taps may shut off in mid-October. The dump closes October 31 to April 6, weather permitting.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/pearrygin-lake-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/pearrygin-lake-state-park.html"
   },
   {
@@ -2400,6 +3104,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/yakima-sportsman-state-park",
     "id": "yakima-sportsman-state-park",
+    "phone": "509-575-2774",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "The park lists drinking water in season. Confirm reopening before planning a spring fill.",
+    "allDay": null,
+    "lengthNote": "Some campsites fit RVs up to 60 ft. Dump lane length is unconfirmed.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/yakima-sportsman-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/yakima-sportsman-state-park.html"
   },
   {
@@ -2427,6 +3139,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=500+T+Ave%2C+Anacortes%2C+WA+98221&benchmark=Public_AR_Current&format=json",
     "id": "anacortes-wastewater-treatment-plant",
+    "phone": "360-299-0953",
+    "phoneLabel": "Wastewater plant",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "The closed station is on the 4th Street side of the treatment plant. Check the construction notice before visiting.",
+    "visitSources": "https://www.anacorteswa.gov/518/Septage-Dump",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/anacortes-wastewater-treatment-plant.html"
   },
   {
@@ -2454,6 +3174,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8th+St+%26+Dale+Ave%2C+Benton+City%2C+WA+99320&benchmark=Public_AR_Current&format=json",
     "id": "benton-city-rv-dump-station",
+    "phone": "509-588-3322",
+    "phoneLabel": "Benton City Hall",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.ci.benton-city.wa.us/newsview.aspx?nid=11535 | https://www.ci.benton-city.wa.us/staff.aspx",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/benton-city-rv-dump-station.html"
   },
   {
@@ -2481,6 +3209,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/illahee-state-park",
     "id": "illahee-state-park",
+    "phone": "360-478-6460",
+    "phoneLabel": "Park office",
+    "potable": null,
+    "waterNote": "The current park notice says both water and the dump are off for the season. Check for a reopening notice.",
+    "allDay": null,
+    "lengthNote": "Campsites reach 40 ft, with limited availability. Dump lane length is unconfirmed.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/illahee-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/illahee-state-park.html"
   },
   {
@@ -2508,6 +3244,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/saltwater-state-park",
     "id": "saltwater-state-park",
+    "phone": "253-661-4956",
+    "phoneLabel": "Park office",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/saltwater-state-park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/saltwater-state-park.html"
   },
   {
@@ -2535,6 +3279,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/winchester-i-90-eastbound",
     "id": "winchester-rest-area-eastbound",
+    "phone": "509-667-3000",
+    "phoneLabel": "WSDOT North Central Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/winchester-i-90-eastbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/winchester-rest-area-eastbound.html"
   },
   {
@@ -2562,6 +3314,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/silver-lake-i-5-southbound",
     "id": "silver-lake-rest-area-southbound",
+    "phone": "206-440-4000",
+    "phoneLabel": "WSDOT Northwest Region",
+    "potable": null,
+    "waterNote": "The entire rest area is closed. Check WSDOT before relying on the listed drinking water.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/silver-lake-i-5-southbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/silver-lake-rest-area-southbound.html"
   },
   {
@@ -2589,6 +3349,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/seatac-i-5-northbound",
     "id": "seatac-rest-area-northbound",
+    "phone": "206-440-4000",
+    "phoneLabel": "WSDOT Northwest Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/seatac-i-5-northbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/seatac-rest-area-northbound.html"
   },
   {
@@ -2616,6 +3384,14 @@
     "accuracy": "site",
     "locationSource": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Address_Points_from_National_Address_Database_view/FeatureServer/0/query?where=Add_Number%3D375+AND+StNam_Full%3D%27Tucker+Ave%27&geometry=-123.0267%2C48.5349%2C-123.0207%2C48.5409&geometryType=esriGeometryEnvelope&inSR=4326&outFields=Add_Number%2CStNam_Full%2CPost_City%2CLandmkName%2CLatitude%2CLongitude&outSR=4326&f=json",
     "id": "friday-harbor-wastewater-plant",
+    "phone": "360-378-5400",
+    "phoneLabel": "Wastewater department",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.fridayharbor.gov/2454/RV-Dump-Station | https://www.fridayharbor.gov/m/directory/department?did=41",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/friday-harbor-wastewater-plant.html"
   },
   {
@@ -2643,6 +3419,14 @@
     "accuracy": "site",
     "locationSource": "https://parks.wa.gov/find-parks/state-parks/lake-wenatchee-state-park",
     "id": "lake-wenatchee-state-park",
+    "phone": "509-763-3101",
+    "phoneLabel": "Park office",
+    "potable": "yes",
+    "waterNote": "There is a winter fill point near the South Park day-use camping area. The dump is in the closed North Campground.",
+    "allDay": null,
+    "lengthNote": "South Park winter camping allows combined rigs up to 20 ft and requires unhitching. The North Campground dump closes for winter.",
+    "arrival": null,
+    "visitSources": "https://parks.wa.gov/find-parks/state-parks/lake-wenatchee-state-park | https://parks.wa.gov/find-activities/winter-schedule",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/lake-wenatchee-state-park.html"
   },
   {
@@ -2670,6 +3454,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/hatton-coulee-sr-26-us-395-multidirectional",
     "id": "hatton-coulee-rest-area",
+    "phone": "509-324-6000",
+    "phoneLabel": "WSDOT Eastern Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/hatton-coulee-sr-26-us-395-multidirectional | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/hatton-coulee-rest-area.html"
   },
   {
@@ -2697,6 +3489,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/winchester-i-90-westbound",
     "id": "winchester-rest-area-westbound",
+    "phone": "509-667-3000",
+    "phoneLabel": "WSDOT North Central Region",
+    "potable": null,
+    "waterNote": "The entire rest area is closed. Check WSDOT before relying on the listed drinking water.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/winchester-i-90-westbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/winchester-rest-area-westbound.html"
   },
   {
@@ -2724,6 +3524,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/schrag-i-90-westbound",
     "id": "schrag-rest-area-westbound",
+    "phone": "509-324-6000",
+    "phoneLabel": "WSDOT Eastern Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/schrag-i-90-westbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/schrag-rest-area-westbound.html"
   },
   {
@@ -2751,6 +3559,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/scatter-creek-i-5-northbound",
     "id": "scatter-creek-rest-area-northbound",
+    "phone": "360-357-2600",
+    "phoneLabel": "WSDOT Olympic Region",
+    "potable": null,
+    "waterNote": "The entire rest area is closed. Check WSDOT before relying on the listed drinking water.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/scatter-creek-i-5-northbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/scatter-creek-rest-area-northbound.html"
   },
   {
@@ -2778,6 +3594,14 @@
     "accuracy": "site",
     "locationSource": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/sprague-lake-i-90-eastbound",
     "id": "sprague-lake-rest-area-eastbound",
+    "phone": "509-324-6000",
+    "phoneLabel": "WSDOT Eastern Region",
+    "potable": "yes",
+    "waterNote": "WSDOT lists drinking water at the rest area. A tank-fill connection at the dump is unconfirmed.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/sprague-lake-i-90-eastbound | https://wsdot.wa.gov/about/contacts/offices-regions",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/sprague-lake-rest-area-eastbound.html"
   }
 ]

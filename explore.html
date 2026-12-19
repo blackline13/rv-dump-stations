@@ -5,8 +5,9 @@
   <div id="regions" role="navigation" aria-label="Browse by state">{regions}</div>
   <label class="search" for="query">{i-search}<input id="query" type="search" name="q" aria-label="Search by city, station or highway" placeholder="Search city, station or highway" autocomplete="off" spellcheck="false"></label>
   <div class="pills">
-    <button type="button" id="free" aria-pressed="false">{i-tag}Free dump</button>
-    <button type="button" id="open" aria-pressed="false">{i-open}Reported open</button>
+    <button type="button" id="free" title="Free dump, entry costs may apply" aria-label="Free dump" aria-pressed="false">{i-tag}Free</button>
+    <button type="button" id="open" aria-label="Reported open" title="Reported open at last check" aria-pressed="false">{i-open}Open</button>
+    <button type="button" id="day" aria-label="Day visitors welcome" title="No overnight stay required" aria-pressed="false">{i-sun}Day use</button>
     <button type="button" id="filters">{i-filters}Filters<b hidden></b></button>
   </div>
   <p id="fee-info" hidden>Free dump only. Parking or entry fees may apply. Check access and closures.</p>
@@ -20,7 +21,7 @@
   </div>
   <div id="empty" hidden><h2>No stations found</h2><p>Try a different city or remove a filter.</p><button type="button" class="action">Show all stations</button></div>
   <ul id="list">{records}</ul>
-  <footer><div>{routes}</div><a href="data.html">Sources and downloads</a><a href="sitemap.xml">Sitemap</a></footer>
+  <footer><a href="guides.html">Trip guides</a><a href="services.html">RV services</a><a href="privacy.html">Privacy</a><div>{routes}</div><a href="data.html">Sources and downloads</a><a href="sitemap.xml">Sitemap</a></footer>
 </div>
 </section>
 <section id="atlas" aria-label="{region} station map">
@@ -43,7 +44,7 @@
 </main>
 <dialog aria-labelledby="filter-label" id="dialog"><form id="form">
 <div class="title-row"><h2 id="filter-label">Filter stations</h2><button type="button" id="dismiss" aria-label="Close filters">{i-cancel}</button></div>
-<div class="fields">{fields}</div><p class="fine">Statuses reflect the date checked. Opening hours and winter access may change.</p>
+<div class="fields">{fields}</div><p class="fine">Day use means no overnight stay is required. Check the status separately. Water may be seasonal. Confirm RV tank filling and dump lane clearance before driving.</p>
 <div class="title-row"><button type="reset">Clear filters</button><button class="primary" type="submit">Show stations</button></div>
 </form></dialog>
 <noscript><p class="noscript">All station pages and route guides work without JavaScript. Enable it for the map and filters.</p></noscript>

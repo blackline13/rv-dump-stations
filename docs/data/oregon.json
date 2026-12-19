@@ -24,6 +24,14 @@
     "accuracy": "station",
     "locationSource": "https://services.arcgis.com/uUvqNMGPm7axC2dD/arcgis/rest/services/OPRD_Rec_Features_View_Hosted_view/FeatureServer/3/query?where=OBJECTID%3D5350&outFields=OBJECTID,NAME,LABEL,DESCRIPTION&outSR=4326&f=pjson",
     "id": "or-bullards-beach-state-park",
+    "phone": "541-347-2209",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": "The park map marks drinking water in the horse camp. Ask staff about the closest permitted fill point.",
+    "allDay": null,
+    "lengthNote": "The campground map lists 63 ft for overnight site A3. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=50 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Fbullards-beach-2023-mapweb.044618.pdf | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Fbullards-beach-2023-mapweb.044618.pdf#page=1",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-bullards-beach-state-park.html"
   },
   {
@@ -51,6 +59,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=410+River+Ave%2C+Eugene%2C+OR+97404&benchmark=Public_AR_Current&format=json",
     "id": "or-eugene-regional-wastewater-treatment-plant",
+    "phone": "541-682-8600",
+    "phoneLabel": "Wastewater plant",
+    "potable": null,
+    "waterNote": null,
+    "allDay": true,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.eugene-or.gov/1907/RV-Dump-Stations",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-eugene-regional-wastewater-treatment-plant.html"
   },
   {
@@ -78,6 +94,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1955+Clackamette+Dr%2C+Oregon+City%2C+OR+97045&benchmark=Public_AR_Current&format=json",
     "id": "or-clackamette-rv-park",
+    "phone": "971-204-4602",
+    "phoneLabel": "City parks office",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://orcity.org/Facilities/Facility/Details/Clackamette-RV-Park-23",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-clackamette-rv-park.html"
   },
   {
@@ -105,6 +129,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=14000+Tideland+Rd%2C+Nehalem%2C+OR+97131&benchmark=Public_AR_Current&format=json",
     "id": "or-nehalem-bay-wastewater-treatment-plant",
+    "phone": "503-368-5125",
+    "phoneLabel": "Wastewater agency",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "This is a self-service station for RV tank waste only. Household waste is prohibited.",
+    "visitSources": "https://www.nbwaor.gov/rv-dump-station",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-nehalem-bay-wastewater-treatment-plant.html"
   },
   {
@@ -132,6 +164,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1040+S+Main+St%2C+Prineville%2C+OR+97754&benchmark=Public_AR_Current&format=json",
     "id": "or-crook-county-rv-park",
+    "phone": "541-447-1209",
+    "phoneLabel": "RV park office",
+    "potable": null,
+    "waterNote": "A separate fresh water fill costs $5. Confirm the drinking water tap with staff.",
+    "allDay": true,
+    "lengthNote": "Overnight pull-through sites reach 70 ft. The park does not specify a dump lane limit.",
+    "arrival": null,
+    "visitSources": "https://www.ccprd.org/crook-county-rv-park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-crook-county-rv-park.html"
   },
   {
@@ -159,6 +199,14 @@
     "accuracy": "address",
     "locationSource": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Address_Points_from_National_Address_Database_view/FeatureServer/0/query?geometry=-124.227%2C43.638%2C-124.163%2C43.702&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=Add_Number%3D100+AND+UPPER%28St_Name%29+LIKE+%27%25ORK+ROCK%25%27&outFields=Add_Number%2CStNam_Full%2CPost_City%2CLandmkName%2CLatitude%2CLongitude&outSR=4326&f=json",
     "id": "or-salmon-harbor-marina",
+    "phone": "541-271-3407",
+    "phoneLabel": "Marina office",
+    "potable": "yes",
+    "waterNote": "Two drinking water fill stations are available at the RV service area.",
+    "allDay": true,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.douglascountyor.gov/511/Contact-Us | https://www.douglascountyor.gov/485/Camping-Rates | https://www.douglascountyor.gov/DocumentCenter/View/21954/08-08-22-Commissioners-Announce-Opening-of-New-Full-Service-RV-Dump-Station#page=1",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-salmon-harbor-marina.html"
   },
   {
@@ -186,6 +234,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1470+24th+Ave%2C+Sweet+Home%2C+OR+97386&benchmark=Public_AR_Current&format=json",
     "id": "or-sweet-home-rv-dump",
+    "phone": "541-967-3917",
+    "phoneLabel": "Linn County Parks",
+    "potable": "yes",
+    "waterNote": "A separate fee applies for drinking water at the dump station.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.linncountyor.gov/media/58236#page=31 | https://www.linncountyor.gov/parksrec/page/faq",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-sweet-home-rv-dump.html"
   },
   {
@@ -213,6 +269,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2125+Highway+395+S%2C+Stanfield%2C+OR+97875&benchmark=Public_AR_Current&format=json",
     "id": "or-pilot-rv-park",
+    "phone": "541-449-1189",
+    "phoneLabel": "RV park office",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "Campers can use the sewer hookup at their own site. The shared station also takes day visitors.",
+    "visitSources": "https://www.pilotrvpark.com/rates/policies/",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-pilot-rv-park.html"
   },
   {
@@ -240,6 +304,14 @@
     "accuracy": "address",
     "locationSource": "https://services1.arcgis.com/znO8Hz1SuVVohYhZ/ArcGIS/rest/services/E911_Address_Points/FeatureServer/0/query?f=json&where=Add_Number%3D875+AND+POSTAL_COMMUNITY%3D%27SISTERS%27+AND+UPPER%28St_Name%29+LIKE+%27%25SISTERS%25%27&outFields=ADDRESS%2CSTREET%2CPOSTAL_COMMUNITY%2CZIPCODE%2CLATITUDE%2CLONGITUDE&outSR=4326",
     "id": "or-sisters-gateway-park-and-mobility-hub",
+    "phone": "541-323-5220",
+    "phoneLabel": "City public works",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.ci.sisters.or.us/media/32361#page=1 | https://www.ci.sisters.or.us/publicworks/page/report-problem",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-sisters-gateway-park-and-mobility-hub.html"
   },
   {
@@ -267,6 +339,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=57420+Old+Portland+Rd%2C+Warren%2C+OR+97053&benchmark=Public_AR_Current&format=json",
     "id": "or-bayport-rv-park-at-scappoose-bay",
+    "phone": "503-397-2161",
+    "phoneLabel": "RV park desk",
+    "potable": null,
+    "waterNote": null,
+    "allDay": false,
+    "lengthNote": "The overnight campground map shows both 35 ft and 40 ft spaces. Ask staff which space fits your RV.",
+    "arrival": "Trailers on park property must have a working tow vehicle.",
+    "visitSources": "https://www.portofcolumbiacounty.org/1222/Bayport-RV-Park-Campground | https://www.portofcolumbiacounty.org/sites/default/files/fileattachments/recreation/page/2721/rv_park_brochure_2023.pdf#page=1",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-bayport-rv-park-at-scappoose-bay.html"
   },
   {
@@ -294,6 +374,14 @@
     "accuracy": "station",
     "locationSource": "https://services.arcgis.com/uUvqNMGPm7axC2dD/arcgis/rest/services/OPRD_Rec_Features_View_Hosted_view/FeatureServer/3/query?where=OBJECTID%3D5369&outFields=OBJECTID,NAME,LABEL,DESCRIPTION&outSR=4326&f=pjson",
     "id": "or-carl-g-washburne-memorial-state-park",
+    "phone": "541-547-3416",
+    "phoneLabel": "Park information",
+    "potable": "yes",
+    "waterNote": "Oregon TripCheck lists drinking water at the park. Check the signs for the drinking water tap.",
+    "allDay": null,
+    "lengthNote": "The campground map lists 54 ft for overnight site 18. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=85 | https://tripcheck.com/pages/rest-areas-rv-dump-stations | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Fwashburne-campground-map-2022web.015657.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-carl-g-washburne-memorial-state-park.html"
   },
   {
@@ -321,6 +409,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=79",
     "id": "or-champoeg-state-heritage-area",
+    "phone": "503-678-1251",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 81 ft for overnight site B28. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=79 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2FChampoeg_brochure_2020_%28web%29113803.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-champoeg-state-heritage-area.html"
   },
   {
@@ -348,6 +444,14 @@
     "accuracy": "station",
     "locationSource": "https://services.arcgis.com/uUvqNMGPm7axC2dD/arcgis/rest/services/OPRD_Rec_Features_View_Hosted_view/FeatureServer/3/query?where=OBJECTID%3D5329&outFields=OBJECTID,NAME,LABEL,DESCRIPTION&outSR=4326&f=pjson",
     "id": "or-humbug-mountain-state-park",
+    "phone": "541-332-6774",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": "The separate picnic shelter southeast of the park has no drinking water. Ask staff about water at the campground.",
+    "allDay": null,
+    "lengthNote": "The campground map lists 93 ft for overnight site 76. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=40 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2FHumbug_Mountain_Map_2020%28web%29011651.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-humbug-mountain-state-park.html"
   },
   {
@@ -375,6 +479,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=20",
     "id": "or-wallowa-lake-state-park",
+    "phone": "541-432-8855",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "For a campsite, count both the trailer and tow vehicle. A 25 ft trailer plus a 22 ft tow vehicle needs 47 ft of space.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=20",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-wallowa-lake-state-park.html"
   },
   {
@@ -402,6 +514,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=69",
     "id": "or-william-m-tugman-state-park",
+    "phone": "541-759-3604",
+    "phoneLabel": "Park information",
+    "potable": "yes",
+    "waterNote": "Oregon TripCheck lists drinking water at the park. Check the signs for the drinking water tap.",
+    "allDay": null,
+    "lengthNote": "The campground map lists 60 ft for overnight site C10. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=69 | https://tripcheck.com/pages/rest-areas-rv-dump-stations | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Ftugman-map-2023web.112358.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-william-m-tugman-state-park.html"
   },
   {
@@ -429,6 +549,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=100+Harbor+St%2C+Florence%2C+OR+97439&benchmark=Public_AR_Current&format=json",
     "id": "or-port-of-siuslaw-campground",
+    "phone": "541-997-3040",
+    "phoneLabel": "Campground and marina",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "Use the campground dump for RV sewage only. Use the boat pumpout for marine tanks.",
+    "visitSources": "https://portofsiuslaw.com/contact-us/ | https://portofsiuslaw.com/rules-regulations/",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-port-of-siuslaw-campground.html"
   },
   {
@@ -456,6 +584,14 @@
     "accuracy": "station",
     "locationSource": "https://services.arcgis.com/uUvqNMGPm7axC2dD/arcgis/rest/services/OPRD_Rec_Features_View_Hosted_view/FeatureServer/3/query?where=OBJECTID%3D5357&outFields=OBJECTID,NAME,LABEL,DESCRIPTION&outSR=4326&f=pjson",
     "id": "or-beverly-beach-state-park",
+    "phone": "541-265-9278",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 60 ft for overnight site G28. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=164 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Fbeverlybeach-map-cg-11x17.051600.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-beverly-beach-state-park.html"
   },
   {
@@ -483,6 +619,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=64555+Nehalem+Hwy+N%2C+Vernonia%2C+OR+97064&benchmark=Public_AR_Current&format=json",
     "id": "or-big-eddy-park",
+    "phone": "503-397-2353",
+    "phoneLabel": "Columbia County Parks",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The park limits RVs to 50 ft for camping. Ask about the dump approach before visiting.",
+    "arrival": null,
+    "visitSources": "https://www.columbiacountyor.gov/departments/ParksForestsRecreation/big-eddy",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-big-eddy-park.html"
   },
   {
@@ -510,6 +654,14 @@
     "accuracy": "site",
     "locationSource": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/query?where=site_cn%3D%276768101010602%27&outFields=site_name%2Coperational_hours%2Clast_update%2Crecarea_description%2Cfee_description%2Cdirections%2Clatitude%2Clongitude&outSR=4326&f=pjson",
     "id": "or-bull-prairie-campground",
+    "phone": "541-676-2155",
+    "phoneLabel": "Heppner Ranger District",
+    "potable": "yes",
+    "waterNote": "Drinking water is available seasonally in the campground and picnic area.",
+    "allDay": true,
+    "lengthNote": "Back-in campsite 6 has a 40 ft RV limit for overnight stays. Check dump access separately.",
+    "arrival": "There is no trash collection. Pack out your garbage.",
+    "visitSources": "https://www.recreation.gov/camping/campgrounds/245988 | https://www.recreation.gov/camping/campsites/10107317",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-bull-prairie-campground.html"
   },
   {
@@ -537,6 +689,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=8",
     "id": "or-clyde-holliday-state-recreation-site",
+    "phone": "541-932-4453",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": "TripCheck lists drinking water. Confirm service after the water main repair before relying on a fill.",
+    "allDay": null,
+    "lengthNote": "The campground map lists 86 ft for overnight site 5. Check dump access separately.",
+    "arrival": "Oregon TripCheck lists the dump season as March through November. Confirm service with the park before a winter trip.",
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=8 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2FClyde_Holliday_Brochure_2020%28web%29105521.pdf | https://tripcheck.com/pages/rest-areas-rv-dump-stations",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-clyde-holliday-state-recreation-site.html"
   },
   {
@@ -564,6 +724,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2110+SW+Frear+St%2C+Roseburg%2C+OR+97471&benchmark=Public_AR_Current&format=json",
     "id": "or-douglas-county-fairgrounds",
+    "phone": "541-440-4425",
+    "phoneLabel": "Fairgrounds RV park",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.douglasfairgrounds.com/p/rentals/rv-park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-douglas-county-fairgrounds.html"
   },
   {
@@ -591,6 +759,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=4",
     "id": "or-farewell-bend-state-recreation-area",
+    "phone": "541-869-2365",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 96 ft for overnight site 66. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=4 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2FFarewell_Bend_Map_2021033613.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-farewell-bend-state-recreation-area.html"
   },
   {
@@ -618,6 +794,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129",
     "id": "or-fort-stevens-state-park",
+    "phone": "503-861-3170",
+    "phoneLabel": "Park office, ext. 21",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 52 ft for overnight site N56. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Fft-stevens-map-bw-2026.034631.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-fort-stevens-state-park.html"
   },
   {
@@ -645,6 +829,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=58",
     "id": "or-harris-beach-state-park",
+    "phone": "541-469-0224",
+    "phoneLabel": "Park information",
+    "potable": "yes",
+    "waterNote": "Oregon TripCheck lists drinking water at the park. Check the signs for the drinking water tap.",
+    "allDay": null,
+    "lengthNote": "The campground map lists 55 ft for overnight site B8. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=58 | https://tripcheck.com/pages/rest-areas-rv-dump-stations | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2F2025-harris-beach-bw-brochure---bco---v3.041815.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-harris-beach-state-park.html"
   },
   {
@@ -672,6 +864,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=75503+Larson+Rd%2C+Rainier%2C+OR+97048&benchmark=Public_AR_Current&format=json",
     "id": "or-hudson-parcher-park",
+    "phone": "503-397-2353",
+    "phoneLabel": "Columbia County Parks",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.columbiacountyor.gov/departments/ParksForestsRecreation/hudson-parcher-park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-hudson-parcher-park.html"
   },
   {
@@ -699,6 +899,14 @@
     "accuracy": "station",
     "locationSource": "https://services.arcgis.com/uUvqNMGPm7axC2dD/arcgis/rest/services/OPRD_Rec_Features_View_Hosted_view/FeatureServer/3/query?where=OBJECTID%3D5327&outFields=OBJECTID,NAME,LABEL,DESCRIPTION&outSR=4326&f=pjson",
     "id": "or-jessie-m-honeyman-memorial-state-park",
+    "phone": "541-997-3641",
+    "phoneLabel": "Campground booth",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 69 ft for overnight site 360. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=95 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Fhoneyman-summer-map-2022web.013329.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-jessie-m-honeyman-memorial-state-park.html"
   },
   {
@@ -726,6 +934,14 @@
     "accuracy": "station",
     "locationSource": "https://services.arcgis.com/uUvqNMGPm7axC2dD/arcgis/rest/services/OPRD_Rec_Features_View_Hosted_view/FeatureServer/3/query?where=OBJECTID%3D5354&outFields=OBJECTID,NAME,LABEL,DESCRIPTION&outSR=4326&f=pjson",
     "id": "or-lapine-state-park",
+    "phone": "541-536-2428",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 90 ft for overnight site 29. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=32 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Flapine-map-2022web.014202.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-lapine-state-park.html"
   },
   {
@@ -753,6 +969,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=142",
     "id": "or-nehalem-bay-state-park",
+    "phone": "503-812-0650",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": "The park lists drinking water at horse camp standpipes. Check permission and the general campground supply before filling an RV.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=142",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-nehalem-bay-state-park.html"
   },
   {
@@ -780,6 +1004,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=34038+N+Honeyman+Rd%2C+Scappoose%2C+OR+97056&benchmark=Public_AR_Current&format=json",
     "id": "or-scappoose-rv-park",
+    "phone": "503-397-2353",
+    "phoneLabel": "Columbia County Parks",
+    "potable": "yes",
+    "waterNote": "Drinking water is listed at the campground.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.columbiacountyor.gov/departments/ParksForestsRecreation/scappoose-rv-park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-scappoose-rv-park.html"
   },
   {
@@ -807,6 +1039,14 @@
     "accuracy": "station",
     "locationSource": "https://services.arcgis.com/uUvqNMGPm7axC2dD/arcgis/rest/services/OPRD_Rec_Features_View_Hosted_view/FeatureServer/3/query?where=OBJECTID%3D5316&outFields=OBJECTID,NAME,LABEL,DESCRIPTION&outSR=4326&f=pjson",
     "id": "or-silver-falls-state-park",
+    "phone": "503-873-8681",
+    "phoneLabel": "Park office, option 3",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 80 ft for overnight site 26. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=151 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2F2024-silver-falls---campground.104025.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-silver-falls-state-park.html"
   },
   {
@@ -834,6 +1074,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=149",
     "id": "or-south-beach-state-park",
+    "phone": "541-867-4715",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 56 ft for overnight site F37. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=149 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Fsouth-beach-map-2022web.015230.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-south-beach-state-park.html"
   },
   {
@@ -861,6 +1109,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=24",
     "id": "or-the-cove-palisades-state-park",
+    "phone": "541-546-3412",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The E Loop map lists 49 ft for overnight site E41. Confirm dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=24 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Fcove-bw-map-2020web.014813.pdf#page=2",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-the-cove-palisades-state-park.html"
   },
   {
@@ -888,6 +1144,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=76",
     "id": "or-valley-of-the-rogue-state-park",
+    "phone": "541-582-3128",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 100 ft for overnight site D3. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=76 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Fvotr-campgroundmap-2024.030610.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-valley-of-the-rogue-state-park.html"
   },
   {
@@ -915,6 +1179,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=B+St+%26+3rd+St%2C+Bay+City%2C+OR+97107&benchmark=Public_AR_Current&format=json",
     "id": "or-bay-city-rv-dump-station",
+    "phone": "503-377-4121",
+    "phoneLabel": "Public works",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.ci.bay-city.or.us/media/10391#page=2",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-bay-city-rv-dump-station.html"
   },
   {
@@ -942,6 +1214,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=90855+Roberts+Rd%2C+Coburg%2C+OR+97408&benchmark=Public_AR_Current&format=json",
     "id": "or-camping-world-eugene-coburg",
+    "phone": "877-465-6570",
+    "phoneLabel": "Camping World",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://rv.campingworld.com/dealer/coburg-oregon",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-camping-world-eugene-coburg.html"
   },
   {
@@ -969,6 +1249,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=24000+NE+Sandy+Blvd%2C+Wood+Village%2C+OR+97060&benchmark=Public_AR_Current&format=json",
     "id": "or-camping-world-portland-wood-village",
+    "phone": "877-268-7319",
+    "phoneLabel": "Camping World",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://rv.campingworld.com/dealer/wood-village-oregon",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-camping-world-portland-wood-village.html"
   },
   {
@@ -996,6 +1284,14 @@
     "accuracy": "area",
     "locationSource": "https://mesonet.agron.iastate.edu/sites/site.php?network=OR_RWIS&station=ODT18",
     "id": "or-charles-reynolds-rest-area",
+    "phone": "503-930-0944",
+    "phoneLabel": "I-84 rest area supervisor",
+    "potable": "yes",
+    "waterNote": "TripCheck lists drinking water at the rest area. RV dumping is on the eastbound side only.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://oregontic.com/about-us/tic-staff/ | https://tripcheck.com/pages/rest-areas-rv-dump-stations | https://oregontic.com/for-businesses/rest-areas/oregon-rest-area-locations/",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-charles-reynolds-rest-area.html"
   },
   {
@@ -1023,6 +1319,14 @@
     "accuracy": "site",
     "locationSource": "https://www.loves.com/locations/or/roseburg/loves-travel-stop-roseburg-312",
     "id": "or-loves-travel-stop-312",
+    "phone": "541-679-1916",
+    "phoneLabel": "Store",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.loves.com/locations/or/roseburg/loves-travel-stop-roseburg-312",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-loves-travel-stop-312.html"
   },
   {
@@ -1050,6 +1354,14 @@
     "accuracy": "site",
     "locationSource": "https://www.loves.com/locations/or/baker-city/loves-travel-stop-baker-city-569",
     "id": "or-loves-travel-stop-569",
+    "phone": "541-239-6009",
+    "phoneLabel": "Store",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.loves.com/locations/or/baker-city/loves-travel-stop-baker-city-569",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-loves-travel-stop-569.html"
   },
   {
@@ -1077,6 +1389,14 @@
     "accuracy": "site",
     "locationSource": "https://www.loves.com/locations/or/albany/loves-travel-stop-albany-728",
     "id": "or-loves-travel-stop-728",
+    "phone": "541-928-1900",
+    "phoneLabel": "Store",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.loves.com/locations/or/albany/loves-travel-stop-albany-728",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-loves-travel-stop-728.html"
   },
   {
@@ -1104,6 +1424,14 @@
     "accuracy": "site",
     "locationSource": "https://www.loves.com/locations/or/madras/loves-travel-stop-madras-795",
     "id": "or-loves-travel-stop-795",
+    "phone": "541-675-6008",
+    "phoneLabel": "Store",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.loves.com/locations/or/madras/loves-travel-stop-madras-795",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-loves-travel-stop-795.html"
   },
   {
@@ -1131,6 +1459,14 @@
     "accuracy": "site",
     "locationSource": "https://www.loves.com/locations/or/klamath-falls/loves-travel-stop-klamath-falls-823",
     "id": "or-loves-travel-stop-823",
+    "phone": "541-363-4499",
+    "phoneLabel": "Store",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.loves.com/locations/or/klamath-falls/loves-travel-stop-klamath-falls-823",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-loves-travel-stop-823.html"
   },
   {
@@ -1158,6 +1494,14 @@
     "accuracy": "site",
     "locationSource": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Address_Points_from_National_Address_Database_view/FeatureServer/0/query?geometry=-124.077%2C44.588%2C-124.013%2C44.652&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=Add_Number%3D2120&outFields=Add_Number%2CStNam_Full%2CPost_City%2CLandmkName%2CLatitude%2CLongitude&outSR=4326&f=json",
     "id": "or-port-of-newport-south-beach-marina",
+    "phone": "541-406-0461",
+    "phoneLabel": "Marina front office",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.portofnewport.com/south-beach-rv-park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-port-of-newport-south-beach-marina.html"
   },
   {
@@ -1185,6 +1529,14 @@
     "accuracy": "site",
     "locationSource": "https://stations.sinclairoil.com/or/hines/south-hines-boulevard",
     "id": "or-sinclair-gas-station-in-hines",
+    "phone": "541-573-6341",
+    "phoneLabel": "Store",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://stations.sinclairoil.com/or/hines/south-hines-boulevard",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-sinclair-gas-station-in-hines.html"
   },
   {
@@ -1212,6 +1564,14 @@
     "accuracy": "site",
     "locationSource": "https://stations.sinclairoil.com/or/union/363-n-main-st",
     "id": "or-sinclair-gas-station-in-union",
+    "phone": "541-562-5043",
+    "phoneLabel": "Store",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://stations.sinclairoil.com/or/union/363-n-main-st",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-sinclair-gas-station-in-union.html"
   },
   {
@@ -1239,6 +1599,14 @@
     "accuracy": "site",
     "locationSource": "https://www.ta-petro.com/location/or/ta-coburg/",
     "id": "or-ta-coburg-0482",
+    "phone": "541-868-2880",
+    "phoneLabel": "Travel center",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.ta-petro.com/location/or/ta-coburg/",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-ta-coburg-0482.html"
   },
   {
@@ -1254,7 +1622,7 @@
     "status": "unknown",
     "hours": null,
     "access": "public",
-    "note": "Look for the Union Creek entrance about 18 miles from Baker City. This campground is on Phillips Reservoir in eastern Oregon. Call 541-894-2332 to confirm access.",
+    "note": "Look for the Union Creek entrance on Phillips Reservoir, about 18 miles from Baker City. Call the campground operator at 541-519-3993 for day access.",
     "source": "https://anthonylakescampgrounds.com/campground-faqs/",
     "sourceName": "Anthony Lakes Campgrounds",
     "extraSource": "https://www.recreation.gov/camping/campgrounds/233115",
@@ -1266,6 +1634,14 @@
     "accuracy": "site",
     "locationSource": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/query?where=site_cn%3D%275518010263%27&outFields=site_name%2Crecarea_description%2Cfee_description%2Cdirections%2Clatitude%2Clongitude&outSR=4326&f=pjson",
     "id": "or-union-creek-campground-at-phillips-reservoir",
+    "phone": "541-519-3993",
+    "phoneLabel": "Campground operator",
+    "potable": "yes",
+    "waterNote": "The campground provides drinking water. The operator lists a separate dump fee for day visitors.",
+    "allDay": null,
+    "lengthNote": "Back-in campsite C13 has a 45 ft RV limit for overnight stays. Check dump access separately.",
+    "arrival": "Call the Union Creek operator to check the current day rate before visiting.",
+    "visitSources": "https://anthonylakescampgrounds.com/campground-faqs/ | https://www.recreation.gov/camping/campgrounds/233115 | https://www.recreation.gov/camping/campsites/90251",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-union-creek-campground-at-phillips-reservoir.html"
   },
   {
@@ -1293,6 +1669,14 @@
     "accuracy": "site",
     "locationSource": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/query?where=site_cn%3D%275025.004621%27&outFields=site_name%2Crecarea_description%2Cfee_description%2Cdirections%2Clatitude%2Clongitude&outSR=4326&f=pjson",
     "id": "or-gull-point-campground",
+    "phone": "541-323-1746",
+    "phoneLabel": "Campground contact",
+    "potable": "yes",
+    "waterNote": "Drinking water is listed at Gull Point Campground. Confirm seasonal service.",
+    "allDay": null,
+    "lengthNote": "Pull-through campsite 001 has a 40 ft RV limit for overnight stays. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://www.recreation.gov/camping/campgrounds/233193 | https://www.recreation.gov/camping/campsites/81742",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-gull-point-campground.html"
   },
   {
@@ -1320,6 +1704,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3700+Knox+Butte+Rd+E%2C+Albany%2C+OR+97322&benchmark=Public_AR_Current&format=json",
     "id": "or-linn-county-expo-center",
+    "phone": "541-926-4314",
+    "phoneLabel": "Expo Center",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "The Expo Center map shows the dump on the west side of the grounds. Confirm access for your event.",
+    "visitSources": "https://irp.cdn-website.com/341a76b3/files/uploaded/RV_CAMPING.pdf#page=1",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-linn-county-expo-center.html"
   },
   {
@@ -1347,6 +1739,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=45931+Santiam+Hwy%2C+Foster%2C+OR+97345&benchmark=Public_AR_Current&format=json",
     "id": "or-river-bend-county-park",
+    "phone": "541-967-3917",
+    "phoneLabel": "Linn County Parks",
+    "potable": "yes",
+    "waterNote": "The county lists drinking water at River Bend. Only registered campers may use the dump.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.linncountyor.gov/media/58236#page=31 | https://www.linncountyor.gov/parksrec/park/river-bend-county-park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-river-bend-county-park.html"
   },
   {
@@ -1374,6 +1774,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=39510+Gross+St%2C+Waterloo%2C+OR+97355&benchmark=Public_AR_Current&format=json",
     "id": "or-waterloo-county-park",
+    "phone": "541-967-3917",
+    "phoneLabel": "Linn County Parks",
+    "potable": "yes",
+    "waterNote": "The county lists drinking water at Waterloo. Only registered campers may use the dump.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "Use a card to pay for one RV tank at a time.",
+    "visitSources": "https://www.linncountyor.gov/parksrec/park/waterloo-county-park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-waterloo-county-park.html"
   },
   {
@@ -1401,6 +1809,14 @@
     "accuracy": "site",
     "locationSource": "https://www.bishs.com/junction-city-oregon/rv-parts",
     "id": "or-bishs-rv-junction-city",
+    "phone": "541-234-0970",
+    "phoneLabel": "RV service",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.bishs.com/junction-city-oregon/rv-parts",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-bishs-rv-junction-city.html"
   },
   {
@@ -1428,6 +1844,14 @@
     "accuracy": "site",
     "locationSource": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/query?where=site_cn%3D%275030010372%27&outFields=site_name%2Crecarea_description%2Cfee_description%2Cdirections%2Clatitude%2Clongitude&outSR=4326&f=pjson",
     "id": "or-digit-point-campground",
+    "phone": "541-365-7001",
+    "phoneLabel": "Chemult Ranger District",
+    "potable": "yes",
+    "waterNote": "The Forest Service lists drinking water at the campground. Check seasonal service before leaving Chemult.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/query?where=site_cn%3D%275030010372%27&outFields=site_name%2Crecarea_description%2Cfee_description%2Cdirections%2Clatitude%2Clongitude&outSR=4326&f=pjson | https://www.fs.usda.gov/media/223934#page=8 | https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/query?where=site_cn%3D%275026010372%27&outFields=site_name%2Crecarea_description%2Cfee_description%2Cdirections%2Clatitude%2Clongitude&outSR=4326&f=pjson",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-digit-point-campground.html"
   },
   {
@@ -1455,6 +1879,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=87658+Harbor+Vista+Rd%2C+Florence%2C+OR+97439&benchmark=Public_AR_Current&format=json",
     "id": "or-harbor-vista-county-park",
+    "phone": "541-682-2000",
+    "phoneLabel": "Lane County Parks",
+    "potable": "yes",
+    "waterNote": "The park lists drinking water. Check with Lane County before driving into the campground.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "Use a card at the day parking station or enter code 97103 in the Passport Parking app.",
+    "visitSources": "https://www.lanecountyor.gov/government/county_departments/public_works/parks/our_parks/harbor_vista",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-harbor-vista-county-park.html"
   },
   {
@@ -1482,6 +1914,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=520+S+Pacific+Hwy+W%2C+Rickreall%2C+OR+97371&benchmark=Public_AR_Current&format=json",
     "id": "or-polk-county-fairgrounds",
+    "phone": "503-623-3048",
+    "phoneLabel": "Fair office",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.co.polk.or.us/sites/default/files/fileattachments/operations/page/3347/rv_lot_rules.pdf#page=1",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-polk-county-fairgrounds.html"
   },
   {
@@ -1509,6 +1949,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=170+S+12th+St%2C+Lakeside%2C+OR+97449&benchmark=Public_AR_Current&format=json",
     "id": "or-tenmile-lakes-county-park",
+    "phone": "541-396-7755",
+    "phoneLabel": "County park reservations",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://co.coos.or.us/tenmile-lakes-park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-tenmile-lakes-county-park.html"
   },
   {
@@ -1536,6 +1984,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=10",
     "id": "or-lake-owyhee-state-park",
+    "phone": "541-709-1902",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": "Indian Creek has seasonal drinking water. Verify water at McCormack separately, especially outside April 15 to October 15.",
+    "allDay": null,
+    "lengthNote": "The McCormack campground map lists 60 ft at overnight site 28. Check dump access separately.",
+    "arrival": "Call before you travel. The park has no cell service or pay phones.",
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=10 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2FLake_Owyhee_Brochure_2020%28web%29110602.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-lake-owyhee-state-park.html"
   },
   {
@@ -1563,6 +2019,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=7",
     "id": "or-unity-lake-state-recreation-site",
+    "phone": "541-446-3470",
+    "phoneLabel": "Park information",
+    "potable": "yes",
+    "waterNote": "TripCheck lists drinking water. Confirm winter water service before relying on it.",
+    "allDay": null,
+    "lengthNote": "The campground map lists 100 ft for overnight site 18. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=7 | https://tripcheck.com/pages/rest-areas-rv-dump-stations | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2FUnity_Llake_Brochure2020%28web%29113155.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-unity-lake-state-recreation-site.html"
   },
   {
@@ -1590,6 +2054,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=423+SW+Portage+Rd%2C+Cascade+Locks%2C+OR+97014&benchmark=Public_AR_Current&format=json",
     "id": "or-marine-park-campground",
+    "phone": "509-637-6911",
+    "phoneLabel": "Campground manager",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://sites.google.com/view/marineparkcg/areasite-details",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-marine-park-campground.html"
   },
   {
@@ -1617,6 +2089,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=105",
     "id": "or-ainsworth-state-park",
+    "phone": "503-793-9885",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=105",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-ainsworth-state-park.html"
   },
   {
@@ -1644,6 +2124,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=1",
     "id": "or-goose-lake-state-recreation-area",
+    "phone": "541-947-3111",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=1",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-goose-lake-state-recreation-area.html"
   },
   {
@@ -1671,6 +2159,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=118",
     "id": "or-memaloose-state-park",
+    "phone": "541-478-3008",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 59 ft for overnight site B7. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=118 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2FCRG_Memaloose_Map_2020_%28web%29114635.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-memaloose-state-park.html"
   },
   {
@@ -1698,6 +2194,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=102",
     "id": "or-milo-mciver-state-park",
+    "phone": "503-630-7150",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 86 ft for overnight site A36. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=102 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2FMcIver_B_W_map_2020_Flat_%28web%29115046.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-milo-mciver-state-park.html"
   },
   {
@@ -1725,6 +2229,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=25",
     "id": "or-prineville-reservoir-state-park-jasper-point",
+    "phone": "541-447-4363",
+    "phoneLabel": "Park information",
+    "potable": "yes",
+    "waterNote": "The park map marks drinking water in the Jasper Point area. Ask about seasonal shutoffs.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=25 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2FPrineville_LOW_RES015019.pdf#page=2",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-prineville-reservoir-state-park-jasper-point.html"
   },
   {
@@ -1752,6 +2264,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=19009+SE+Barton+Park+Rd%2C+Boring%2C+OR+97009&benchmark=Public_AR_Current&format=json",
     "id": "or-barton-park",
+    "phone": "503-742-4422",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://reservations.clackamas.us/reservation/camping/index.asp",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-barton-park.html"
   },
   {
@@ -1779,6 +2299,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=16185+S+Feyrer+Park+Rd%2C+Molalla%2C+OR+97038&benchmark=Public_AR_Current&format=json",
     "id": "or-feyrer-park",
+    "phone": "503-829-6621",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://reservations.clackamas.us/reservation/camping/index.asp",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-feyrer-park.html"
   },
   {
@@ -1806,6 +2334,14 @@
     "accuracy": "address",
     "locationSource": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=24526+S+Metzler+Park+Rd%2C+Estacada%2C+OR+97023&benchmark=Public_AR_Current&format=json",
     "id": "or-metzler-park",
+    "phone": "503-630-4743",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://reservations.clackamas.us/reservation/camping/index.asp",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-metzler-park.html"
   },
   {
@@ -1833,6 +2369,14 @@
     "accuracy": "address",
     "locationSource": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Address_Points_from_National_Address_Database_view/FeatureServer/0/query?geometry=-121.582%2C44.258%2C-121.518%2C44.322&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=Add_Number%3D504+AND+UPPER%28St_Name%29+LIKE+%27%25LOCUST%25%27&outFields=Add_Number%2CStNam_Full%2CPost_City%2CLandmkName%2CLatitude%2CLongitude&outSR=4326&f=json",
     "id": "or-sisters-creekside-campground",
+    "phone": "541-323-5218",
+    "phoneLabel": "Campground information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.ci.sisters.or.us/creekside-campground",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-sisters-creekside-campground.html"
   },
   {
@@ -1860,6 +2404,14 @@
     "accuracy": "site",
     "locationSource": "https://www.blm.gov/visit/gerber-recreation-area",
     "id": "or-gerber-recreation-area",
+    "phone": "541-883-6916",
+    "phoneLabel": "Klamath Falls BLM",
+    "potable": "yes",
+    "waterNote": "Drinking water is normally provided from May to September. Services stop in the off-season.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.blm.gov/visit/gerber-recreation-area",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-gerber-recreation-area.html"
   },
   {
@@ -1887,6 +2439,14 @@
     "accuracy": "site",
     "locationSource": "https://www.blm.gov/visit/hyatt-lake-recreation-area",
     "id": "or-hyatt-lake-campground",
+    "phone": "541-618-2200",
+    "phoneLabel": "BLM facility information",
+    "potable": null,
+    "waterNote": "The drinking water hand pump is at Wildcat, about two miles beyond the main campground. Confirm water at the RV dump separately.",
+    "allDay": null,
+    "lengthNote": "Back-in campsite A01 has a 44 ft vehicle limit for overnight stays. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://www.blm.gov/visit/hyatt-lake-recreation-area | https://www.recreation.gov/camping/campgrounds/250031?tab=campsites | https://www.recreation.gov/camping/campsites/93701",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-hyatt-lake-campground.html"
   },
   {
@@ -1914,6 +2474,14 @@
     "accuracy": "site",
     "locationSource": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/usace_recreation_areas/FeatureServer/0/query?objectIds=1013&outFields=OBJECTID%2CRECPROJECTSITEAREANAME%2CMANAGINGAGENCY&outSR=4326&returnGeometry=false&returnCentroid=true&f=json",
     "id": "or-lepage-park",
+    "phone": "541-739-1135",
+    "phoneLabel": "John Day Dam office",
+    "potable": "yes",
+    "waterNote": "Drinking water is available in the campground. Confirm availability outside camping season.",
+    "allDay": null,
+    "lengthNote": "Pull-through campsite 06 has a 53 ft RV limit for overnight stays. Check dump access separately.",
+    "arrival": "For in-season questions, call the LePage gatehouse at 541-739-2713 from April 15 to October 15.",
+    "visitSources": "https://www.recreation.gov/camping/campgrounds/233536 | https://www.recreation.gov/camping/campsites/20861",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-lepage-park.html"
   },
   {
@@ -1941,6 +2509,14 @@
     "accuracy": "site",
     "locationSource": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/usace_recreation_areas/FeatureServer/0/query?objectIds=835&outFields=OBJECTID%2CRECPROJECTSITEAREANAME%2CMANAGINGAGENCY&outSR=4326&returnGeometry=false&returnCentroid=true&f=json",
     "id": "or-pine-meadows-campground",
+    "phone": "541-942-8657",
+    "phoneLabel": "Campground contact",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "Pull-through campsite 55 has a 72 ft vehicle limit for overnight stays. Check dump access separately.",
+    "arrival": "Overnight fees include two vehicles per site. Extra visitor vehicles are not allowed.",
+    "visitSources": "https://www.recreation.gov/camping/campgrounds/233585 | https://www.recreation.gov/camping/campsites/39785",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-pine-meadows-campground.html"
   },
   {
@@ -1968,6 +2544,14 @@
     "accuracy": "site",
     "locationSource": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/usace_recreation_areas/FeatureServer/0/query?objectIds=884&outFields=OBJECTID%2CRECPROJECTSITEAREANAME%2CMANAGINGAGENCY&outSR=4326&returnGeometry=false&returnCentroid=true&f=json",
     "id": "or-schwarz-park",
+    "phone": "541-942-1418",
+    "phoneLabel": "Campground contact",
+    "potable": "yes",
+    "waterNote": "Drinking water is listed among campground facilities. Check seasonal access.",
+    "allDay": null,
+    "lengthNote": "Back-in campsite 015 has a 54 ft RV limit for overnight stays. Check dump access separately.",
+    "arrival": "Single sites allow two vehicles and double sites allow four. Extra visitor vehicles are not allowed.",
+    "visitSources": "https://www.recreation.gov/camping/campgrounds/233623 | https://www.recreation.gov/camping/campsites/22763",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-schwarz-park.html"
   },
   {
@@ -1995,6 +2579,14 @@
     "accuracy": "site",
     "locationSource": "https://www.blm.gov/visit/topsy-campground",
     "id": "or-topsy-campground",
+    "phone": "541-883-6916",
+    "phoneLabel": "Klamath Falls BLM",
+    "potable": "yes",
+    "waterNote": "BLM lists drinking water at the campground during the operating season.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.blm.gov/visit/topsy-campground",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-topsy-campground.html"
   },
   {
@@ -2022,6 +2614,14 @@
     "accuracy": "site",
     "locationSource": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/query?where=site_cn%3D%275026010372%27&outFields=site_name%2Crecarea_description%2Cfee_description%2Cdirections%2Clatitude%2Clongitude&outSR=4326&f=pjson",
     "id": "or-walt-haring-sno-park-and-campground",
+    "phone": "541-365-7001",
+    "phoneLabel": "Chemult Ranger District",
+    "potable": "yes",
+    "waterNote": "Drinking water and dumping are available only in summer.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": "The Sno-Park permit season runs November 1 through April 30. The RV dump operates only during summer.",
+    "visitSources": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/query?where=site_cn%3D%275026010372%27&outFields=site_name%2Crecarea_description%2Cfee_description%2Cdirections%2Clatitude%2Clongitude&outSR=4326&f=pjson",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-walt-haring-sno-park-and-campground.html"
   },
   {
@@ -2049,6 +2649,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=134",
     "id": "or-cape-lookout-state-park",
+    "phone": "503-842-4981",
+    "phoneLabel": "Park information",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": "The campground map lists 60 ft for overnight site C23. Check dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=134 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2FCape_Lookout_2020_Map_B_W%28web%29044154.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-cape-lookout-state-park.html"
   },
   {
@@ -2076,6 +2684,14 @@
     "accuracy": "site",
     "locationSource": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=165",
     "id": "or-collier-memorial-state-park",
+    "phone": "541-783-2471",
+    "phoneLabel": "Park information",
+    "potable": "no",
+    "waterNote": "The park has turned off the drinking water fill at the dump under county water restrictions.",
+    "allDay": null,
+    "lengthNote": "The camping map lists 65 ft for overnight site B24. Confirm dump access separately.",
+    "arrival": null,
+    "visitSources": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=165 | https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2Fcollier-bw-brochure-2022web.024809.pdf",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-collier-memorial-state-park.html"
   },
   {
@@ -2103,6 +2719,14 @@
     "accuracy": "site",
     "locationSource": "https://www.nps.gov/crla/structured_data_crla.json",
     "id": "or-mazama-campground-at-crater-lake-national-park",
+    "phone": "866-292-6720",
+    "phoneLabel": "Campground operator",
+    "potable": "yes",
+    "waterNote": "The campground provides drinking water seasonally. Confirm opening dates after winter.",
+    "allDay": null,
+    "lengthNote": "For overnight camping, the park lists limits of 50 ft for RVs and 35 ft for trailers.",
+    "arrival": null,
+    "visitSources": "https://www.nps.gov/crla/planyourvisit/mazama_campground.htm | https://www.recreation.gov/camping/campgrounds/10337002 | https://explorecraterlake.com/stay-at-crater-lake/mazama-campground/ | https://home.nps.gov/crla/planyourvisit/mazama_campground.htm",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-mazama-campground-at-crater-lake-national-park.html"
   },
   {
@@ -2130,6 +2754,14 @@
     "accuracy": "site",
     "locationSource": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Address_Points_from_National_Address_Database_view/FeatureServer/0/query?geometry=-124.045%2C44.888%2C-123.981%2C44.952&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=Add_Number%3D4815+AND+St_Name%3D%2751st%27&outFields=Add_Number%2CStNam_Full%2CPost_City%2CLandmkName%2CLatitude%2CLongitude&outSR=4326&f=json",
     "id": "or-lincoln-city-inlet-avenue-lot",
+    "phone": "541-994-2131",
+    "phoneLabel": "City parks and recreation",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.lincolncityparksandrec.org/faqs",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-lincoln-city-inlet-avenue-lot.html"
   },
   {
@@ -2157,6 +2789,14 @@
     "accuracy": "site",
     "locationSource": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/query?where=site_cn%3D%279407.005181%27&outFields=site_name%2Crecarea_description%2Cfee_description%2Cdirections%2Clatitude%2Clongitude&outSR=4326&f=pjson",
     "id": "or-quosatana-campground",
+    "phone": "541-247-3600",
+    "phoneLabel": "Gold Beach Ranger District",
+    "potable": "yes",
+    "waterNote": "The campground lists drinking water. The dump itself is closed for repairs.",
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/query?where=site_cn%3D%279407.005181%27&outFields=site_name%2Crecarea_description%2Cfee_description%2Cdirections%2Clatitude%2Clongitude&outSR=4326&f=pjson | https://www.recreation.gov/camping/campgrounds/234159",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-quosatana-campground.html"
   },
   {
@@ -2184,6 +2824,14 @@
     "accuracy": "address",
     "locationSource": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Address_Points_from_National_Address_Database_view/FeatureServer/0/query?geometry=-123.332%2C44.088%2C-123.268%2C44.152&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=Add_Number%3D25950&outFields=Add_Number%2CStNam_Full%2CPost_City%2CLandmkName%2CLatitude%2CLongitude&outSR=4326&f=json",
     "id": "or-richardson-park",
+    "phone": "541-682-2000",
+    "phoneLabel": "Lane County Parks",
+    "potable": null,
+    "waterNote": null,
+    "allDay": null,
+    "lengthNote": null,
+    "arrival": null,
+    "visitSources": "https://www.lanecountyor.gov/government/county_departments/public_works/parks/our_parks/richardson_park",
     "url": "https://blackline13.github.io/rv-dump-stations/stations/or-richardson-park.html"
   }
 ]

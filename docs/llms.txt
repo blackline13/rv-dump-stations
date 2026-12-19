@@ -4,6 +4,8 @@
 
 ## Directory
 
+- [Trip guides](https://blackline13.github.io/rv-dump-stations/guides.html)
+- [California I-5 by direction](https://blackline13.github.io/rv-dump-stations/routes/california-i-5.html)
 - [California map and station pages](https://blackline13.github.io/rv-dump-stations/california.html)
 - [California records](https://blackline13.github.io/rv-dump-stations/data/california.json)
 - [Oregon map and station pages](https://blackline13.github.io/rv-dump-stations/oregon.html)
@@ -13,6 +15,29 @@
 - [Methodology and source notes](https://blackline13.github.io/rv-dump-stations/data.html)
 - [All records](https://blackline13.github.io/rv-dump-stations/data/stations.json)
 - [Sitemap](https://blackline13.github.io/rv-dump-stations/sitemap.xml)
+
+## Trip planning
+
+Potable water refers to the facility. Verify tank fill rules. Read lengthNote to distinguish campsite limits from dump lane access. Empty fields are unconfirmed.
+
+- [California Free](https://blackline13.github.io/rv-dump-stations/guides/california-free.html)
+- [California Without Camping](https://blackline13.github.io/rv-dump-stations/guides/california-without-camping.html)
+- [California San Diego](https://blackline13.github.io/rv-dump-stations/guides/california-san-diego.html)
+- [California Madera](https://blackline13.github.io/rv-dump-stations/guides/california-madera.html)
+- [California El Centro](https://blackline13.github.io/rv-dump-stations/guides/california-el-centro.html)
+- [California San Clemente](https://blackline13.github.io/rv-dump-stations/guides/california-san-clemente.html)
+- [California Lodi](https://blackline13.github.io/rv-dump-stations/guides/california-lodi.html)
+- [California Bakersfield](https://blackline13.github.io/rv-dump-stations/guides/california-bakersfield.html)
+- [Washington Free](https://blackline13.github.io/rv-dump-stations/guides/washington-free.html)
+- [Washington Without Camping](https://blackline13.github.io/rv-dump-stations/guides/washington-without-camping.html)
+- [Washington Olympia](https://blackline13.github.io/rv-dump-stations/guides/washington-olympia.html)
+- [Washington Ridgefield](https://blackline13.github.io/rv-dump-stations/guides/washington-ridgefield.html)
+- [Washington Yakima](https://blackline13.github.io/rv-dump-stations/guides/washington-yakima.html)
+- [Oregon Free](https://blackline13.github.io/rv-dump-stations/guides/oregon-free.html)
+- [Oregon Without Camping](https://blackline13.github.io/rv-dump-stations/guides/oregon-without-camping.html)
+- [Oregon Florence](https://blackline13.github.io/rv-dump-stations/guides/oregon-florence.html)
+- [Oregon Newport](https://blackline13.github.io/rv-dump-stations/guides/oregon-newport.html)
+- [Oregon Eugene](https://blackline13.github.io/rv-dump-stations/guides/oregon-eugene.html)
 
 ## Station pages
 

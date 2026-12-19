@@ -65,6 +65,9 @@ function match(s,f=filters){
   &&matchesQuery(s)
   &&(!f.access||s.access===f.access)&&(!f.status||s.status===f.status)
   &&(!f.kind||s.kind===f.kind)&&(!f.way||s.direction===f.way)
+  &&(!f.water||(s.potable||'unknown')===f.water)
+  &&(!f.schedule||(s.allDay===true?'24h':s.allDay===false?'limited':'unknown')===f.schedule)
+  &&(!f.city||s.city===f.city)&&(!f.availability||s.status!=='closed')&&(!f.size||s.lengthNote)
   &&(!f.road||s.road?.split('/').includes(f.road))
   &&(!f.fee||(s.fee===null?'unlisted':s.fee===0?'free':'paid')===f.fee)
 }
@@ -116,6 +119,17 @@ function pick(item){
    if(dy<0||dy+row.offsetHeight>panel.clientHeight)panel.scrollTop+=dy-12;
   }
   popup.insertAdjacentHTML('beforeend','<h2>'+text(fmt(item))+'</h2><p>'+text(item.address)+'</p><div class="meta">'+row.querySelector('.state').outerHTML+'<span class="price">'+text(item.price)+'</span></div><p>'+text(item.visit)+' · '+text(item.hours||'Confirm hours with the operator.')+'</p>'+(item.feeNote?'<p>'+text(item.feeNote)+'</p>':'')+'<div class="actions"><a class="primary action" href="stations/'+item.id+'.html">Station details</a><a class="action" target="_blank" rel="noopener noreferrer" href="'+text(item.maps)+'">'+icons.go+'Google Maps</a></div>')
+  const links=popup.querySelector('.actions');
+  links.dataset.stop=item.id;
+  if(item.waterNote||item.lengthNote){
+    const facts=document.createElement('p');facts.className='fine';
+    facts.textContent=[item.waterNote,item.lengthNote].filter(Boolean).join(' ');links.before(facts)
+  }
+  if(item.phone){
+    const a=document.createElement('a');a.className='action';a.href='tel:+1'+item.phone.replace(/-/g,'');
+    a.title=item.phoneLabel;a.innerHTML=icons.phone+text(item.phone);
+    links.append(a)
+  }
   atlas.select(item);
  }
  syncURL()
@@ -136,9 +150,10 @@ function render(fit=true){
  }
  list.replaceChildren(frag);list.parentElement.scrollTop=0;
  $('saved').classList.toggle('active',onlySaved);$('explore').classList.toggle('active',!onlySaved);
- $('heading').textContent=onlySaved?'Saved stations':initialHeading;
+ $('heading').textContent=onlySaved?'Saved stations':filters.city||initialHeading;
  $('regions').hidden=onlySaved;
  $('fee-info').hidden=filters.fee!=='free';
+ $('day').setAttribute('aria-pressed',String(filters.access==='public'));
  $('free').setAttribute('aria-pressed',String(filters.fee==='free'));$('open').setAttribute('aria-pressed',String(filters.status==='open'));
  const n=Object.values(filters).filter(Boolean).length;
  $('filters').classList.toggle('on',!!n);$('filters').querySelector('b').hidden=!n;$('filters').querySelector('b').textContent=n;
@@ -188,6 +203,7 @@ for(let s of stations){
  li.onmouseenter=()=>atlas.highlight(s.id);li.onmouseleave=()=>atlas.highlight(null)
 }
 for(const key of ['saved','explore'])$(key).onclick=e=>{if(!document.body.dataset.region&&!e.metaKey&&!e.ctrlKey){e.preventDefault();reset(key==='saved')}};
+$('day').onclick=()=>{filters.access=filters.access==='public'?'':'public';render()};
 $('free').onclick=()=>{filters.fee=filters.fee==='free'?'':'free';render()};
 $('open').onclick=()=>{filters.status=filters.status==='open'?'':'open';render()};
 $('clear').onclick=()=>reset(onlySaved);

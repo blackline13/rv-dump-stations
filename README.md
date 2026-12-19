@@ -24,3 +24,22 @@ Keep the Search Console HTML verification file, BingSiteAuth.xml and the IndexNo
 - The list and individual pages work with JavaScript disabled. Every page has a canonical URL and links to data. `sitemap.xml` enumerates the pages. `llms.txt` is a supplementary directory index. Search engine discovery, indexing and citations are independent decisions by their providers.
 
 The directory is a dated research snapshot. Review station status frequently, especially before seasonal changes. Corrections are welcome via public issues with a link to the operator.
+
+## Trip planning
+
+The [trip guides](https://blackline13.github.io/rv-dump-stations/guides.html) combine city comparisons, day visits, waived dump fees and highway guides. City links select the exact city field. The regular search field also matches nearby station names and addresses. Day-visit and free guides omit reported closures. Check status and seasonal restrictions separately.
+
+- `allDay` describes dump hours. Unknown values are null. A 24-hour store alone does not qualify.
+- `potable` describes drinking water on the property. Consult `waterNote` and ask about seasonal service and RV fills. Consult `lengthNote` for the scope of any rig size figure.
+- `phoneLabel` identifies the office serving the station. `visitSources` lists supporting URLs separated by a vertical bar.
+- Run `python verify.py` after building. This checks HTML links, guides, structured data, phone fields, sponsorship labels and all exports offline.
+
+## Corrections and privacy
+
+Visitor reports open a draft on GitHub. Visitors choose whether to post publicly. Review new issues against current operator information before changing the station record. The directory never updates status automatically from a report.
+
+The counters on the [privacy page](https://blackline13.github.io/rv-dump-stations/privacy.html) remain local to each browser. No analytics server or third-party tracker is configured. A download represents that browser only. Search Console and Bing Webmaster Tools are separate owner reports for external search activity.
+
+## Local service listings
+
+The directory is informational. It does not accept bookings or payments. Unpaid service searches open Google Maps. The empty `partners.json` file keeps commercial placements off. For an approved placement the generator requires the exact state code, city, name, HTTPS website, category (campground, pump or rental) and type (sponsored or affiliate). Verify the operator, placement terms, hosting policy and required disclosures before activating any link. Listings are labeled and kept separate from the station rankings.
